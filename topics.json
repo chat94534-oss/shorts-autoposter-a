@@ -1114,5 +1114,749 @@
       "tight shot of a purple-blue tongue, cold light",
       "close-up of a sheep kneeling in grass, stark light"
     ]
+  },
+  {
+    "id": "kauri-dieback",
+    "photo_query": "kauri tree",
+    "title": "New Zealand's 2,000-year-old trees are bleeding to death #shorts",
+    "description": "Kauri dieback, a root-rotting microbe spread in mud on boots, is killing New Zealand's ancient kauri trees and has no cure. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "kauri",
+      "tree disease",
+      "new zealand",
+      "phytophthora",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "New Zealand's oldest trees are bleeding to death. Kauri can live for two thousand years, but a microbe called Phytophthora is rotting them from the roots up. Infected giants ooze golden resin from wounds at their base while the canopy yellows and thins. There is no cure. The spores travel in a speck of mud on a hiker's boot, so whole forest tracks have closed. One footstep can end two thousand years.",
+    "captions": [
+      "Bleeding trees.",
+      "Rotting from the roots.",
+      "Golden resin wounds.",
+      "No cure.",
+      "Spread by one boot."
+    ],
+    "image_prompts": [
+      "extreme close-up of golden resin oozing from a wound in grey kauri bark, harsh light",
+      "macro of rotting black tree roots in wet soil, high contrast",
+      "close-up of a resin-crusted lesion at the base of a giant trunk, dramatic side light",
+      "tight shot of yellowing dying kauri leaves against dark sky, stark light",
+      "close-up of a muddy hiking boot sole caked in soil, cold harsh light"
+    ]
+  },
+  {
+    "id": "clathrus-archeri-octopus-stinkhorn",
+    "photo_query": "clathrus archeri",
+    "title": "This fungus hatches from an egg and smells like a corpse #shorts",
+    "description": "The octopus stinkhorn bursts from a jelly egg as blood-red tentacles coated in slime that reeks of rotting meat. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "octopus stinkhorn",
+      "fungus",
+      "devil's fingers",
+      "mushroom",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "This fungus hatches from an egg and smells like a corpse. The octopus stinkhorn starts as a pale, jelly-filled ball buried in leaf litter. Then it splits open, and blood-red tentacles peel outward like a creature crawling free. Each arm is smeared with dark slime that reeks of rotting meat. Flies swarm it, feed, and carry its spores away. Native to Australia, it has now spread across Europe.",
+    "captions": [
+      "It hatches.",
+      "From a jelly egg.",
+      "Blood-red tentacles.",
+      "Reeks of rot.",
+      "Flies carry it."
+    ],
+    "image_prompts": [
+      "extreme close-up of a pale gelatinous fungus egg splitting open in leaf litter, harsh light",
+      "macro of blood-red fungal tentacles unfurling from a white egg, high contrast",
+      "close-up of dark slime smeared on a red fungal arm, dramatic light",
+      "tight shot of flies crawling over red stinkhorn tentacles, stark light",
+      "close-up of a red octopus-shaped fungus on a dark forest floor, cold light"
+    ]
+  },
+  {
+    "id": "gibellula-spider-zombie-fungus",
+    "photo_query": "gibellula spider fungus",
+    "title": "A fungus found in an Irish cave turns spiders into zombies #shorts",
+    "description": "Gibellula attenboroughii, found in a Northern Irish cave, kills cave spiders and leaves them shrouded in white fungus out in the open. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "zombie fungus",
+      "spider",
+      "cave",
+      "attenborough",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "In 2021, a film crew in a Northern Irish cave found something new: a fungus that zombifies spiders. Cave spiders normally hide in dark webs. Infected ones are found dead out in the open, clinging to the ceiling, buried under a fuzzy white shroud of fungus. Scientists suspect it hijacks their behaviour, driving them into exposed spots where its spores spread best. It's named after David Attenborough.",
+    "captions": [
+      "A new zombie fungus.",
+      "It targets spiders.",
+      "Dead in the open.",
+      "Shrouded in white.",
+      "Named for Attenborough."
+    ],
+    "image_prompts": [
+      "extreme close-up of a spider covered in fuzzy white fungus on a cave ceiling, harsh torchlight",
+      "macro of a cave spider in a dark web, high contrast",
+      "close-up of fungal threads bursting from spider legs, dramatic light",
+      "tight shot of a white mummified spider on wet rock, stark light",
+      "close-up of fungal spore stalks on a dead spider, cold light"
+    ]
+  },
+  {
+    "id": "upas-tree-dart-poison",
+    "photo_query": "antiaris toxicaria",
+    "title": "This tree's sap was used to poison blowgun darts #shorts",
+    "description": "The upas tree bleeds a milky sap full of heart-stopping toxins that hunters in Southeast Asia used on blowgun darts. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "upas tree",
+      "poison",
+      "plant",
+      "blowgun",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "Legend said this tree killed every living thing for miles around. That part was a myth. The real upas tree is still deadly. Cut its bark and it bleeds a milky sap packed with heart-stopping toxins. For centuries, hunters across Southeast Asia smeared it on blowgun darts. One scratch, and the poison slows the heart, then scrambles its rhythm until it stops. The tree just keeps growing.",
+    "captions": [
+      "A legendary killer.",
+      "The myth was wrong.",
+      "Milky poison sap.",
+      "Blowgun darts.",
+      "The heart stops."
+    ],
+    "image_prompts": [
+      "extreme close-up of milky white sap bleeding from cut tree bark, harsh light",
+      "macro of sap droplets on a dark tree trunk, high contrast",
+      "close-up of a dart tip coated in white sap, dramatic light",
+      "tight shot of a bamboo blowgun dart against dark background, stark light",
+      "close-up of a towering grey trunk with dripping wounds, cold light"
+    ]
+  },
+  {
+    "id": "black-walnut-juglone",
+    "photo_query": "black walnut tree",
+    "title": "This tree poisons every plant that grows near it #shorts",
+    "description": "Black walnut trees leak juglone into the soil, killing tomatoes and other plants, and fresh shavings can cripple horses. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "black walnut",
+      "juglone",
+      "allelopathy",
+      "tree",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "The black walnut tree poisons its neighbours. Its roots, leaves and husks leak a chemical called juglone into the soil. Tomatoes planted beneath it wilt and die. Apple trees, pines and blueberries sicken too. The toxin spreads as far as the roots reach, sometimes fifty feet out. Even horses aren't safe: bedding made from fresh walnut shavings can cripple their hooves within a day. Under a black walnut, very little else survives.",
+    "captions": [
+      "A poisonous tree.",
+      "Juglone in the soil.",
+      "Tomatoes wilt and die.",
+      "Fifty feet of poison.",
+      "Horses crippled."
+    ],
+    "image_prompts": [
+      "extreme close-up of a black walnut husk splitting open, harsh light",
+      "macro of wilted blackened tomato leaves, high contrast",
+      "close-up of dark tree roots spreading through soil, dramatic light",
+      "tight shot of a dying sapling under a walnut tree, stark light",
+      "close-up of a horse hoof on wood shavings, cold light"
+    ]
+  },
+  {
+    "id": "domestic-cat-bird-toll",
+    "photo_query": "cat hunting bird",
+    "title": "America's deadliest bird predator sleeps on your sofa #shorts",
+    "description": "Free-roaming cats kill an estimated 1 to 4 billion birds a year in the US and have helped drive dozens of species extinct. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "cat",
+      "birds",
+      "predator",
+      "extinction",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "America's deadliest bird predator is sleeping on your sofa. A 2013 study estimated free-roaming cats in the US kill between one and four billion birds every year, plus billions of small mammals. Worldwide, cats have helped drive at least sixty-three species extinct. On islands, a few cats can wipe out an entire colony. The Stephens Island wren vanished soon after cats arrived. Cute, fluffy, and lethal.",
+    "captions": [
+      "The deadliest predator.",
+      "Billions of birds.",
+      "Every single year.",
+      "63 species extinct.",
+      "Cute and lethal."
+    ],
+    "image_prompts": [
+      "extreme close-up of a cat's eyes locked on prey, harsh light",
+      "macro of a cat's claws extended, high contrast",
+      "close-up of a cat with a small bird in its jaws, dramatic light",
+      "tight shot of scattered feathers on grass, stark light",
+      "close-up of a sleeping house cat's face, cold light"
+    ]
+  },
+  {
+    "id": "african-swine-fever",
+    "photo_query": "wild boar",
+    "title": "This virus kills almost every pig it infects #shorts",
+    "description": "African swine fever causes fever and internal bleeding in pigs, has no cure, and wiped out a huge share of the world's pigs. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "african swine fever",
+      "pig",
+      "virus",
+      "wild boar",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "There's a virus that kills almost every pig it infects. African swine fever makes pigs burn with fever, then bleed internally until their skin flushes purple and their organs fail. There's no cure. The virus survives for months in frozen pork, and one discarded sandwich can start an outbreak. When it hit China in 2018, roughly a quarter of the world's pigs were lost. It's harmless to humans. Not to them.",
+    "captions": [
+      "Almost every pig dies.",
+      "Fever and bleeding.",
+      "No cure.",
+      "Months in frozen meat.",
+      "A quarter of all pigs."
+    ],
+    "image_prompts": [
+      "extreme close-up of a wild boar's snout and eye, harsh light",
+      "macro of purple-blotched pig skin, high contrast",
+      "close-up of a feverish pig lying in straw, dramatic light",
+      "tight shot of a frozen pork sausage with frost crystals, stark light",
+      "close-up of an empty pig pen gate, cold light"
+    ]
+  },
+  {
+    "id": "tanis-fish-impact-glass",
+    "photo_query": "paddlefish fossil",
+    "title": "These fish died within an hour of the dinosaur-killing asteroid #shorts",
+    "description": "At the Tanis fossil site in North Dakota, fish were found with tiny impact glass beads lodged in their gills. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "tanis",
+      "fossil",
+      "asteroid",
+      "paddlefish",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "These fish died within an hour of the asteroid that killed the dinosaurs. At a fossil site in North Dakota called Tanis, sturgeon and paddlefish were found with tiny glass beads lodged in their gills. The beads were molten rock blasted from the impact crater thousands of miles away, raining from the sky. The fish breathed them in as a giant surge of water buried them alive.",
+    "captions": [
+      "Died within an hour.",
+      "Glass in their gills.",
+      "Molten rock rain.",
+      "Breathed it in.",
+      "Buried alive."
+    ],
+    "image_prompts": [
+      "extreme close-up of a fossil fish gill with tiny glass beads, harsh light",
+      "macro of glowing glass spherules falling, high contrast",
+      "close-up of a fossil paddlefish in layered rock, dramatic light",
+      "tight shot of a sturgeon fossil head, stark light",
+      "close-up of muddy sediment layers burying a fish, cold light"
+    ]
+  },
+  {
+    "id": "messel-pit-mating-turtles",
+    "photo_query": "messel pit turtle fossil",
+    "title": "These turtles died mid-mating 47 million years ago #shorts",
+    "description": "At Germany's Messel Pit, nine pairs of fossil turtles were found still locked together, likely killed by toxic lake water. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "messel pit",
+      "fossil",
+      "turtle",
+      "prehistoric",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "Forty-seven million years ago, these turtles died mid-mating and stayed that way. At Germany's Messel Pit, scientists have found nine pairs of fossil turtles still locked together. The lake they lived in had poisonous water at its depths. Scientists think the couples drifted down while mating and were overcome before they could separate. They sank into the mud, and the mud turned to stone. Their final moment lasted forty-seven million years.",
+    "captions": [
+      "Died mid-mating.",
+      "Nine locked pairs.",
+      "Poisonous depths.",
+      "No time to separate.",
+      "Turned to stone."
+    ],
+    "image_prompts": [
+      "extreme close-up of two fossil turtles joined together in shale, harsh light",
+      "macro of a fossil turtle shell in dark rock, high contrast",
+      "close-up of murky green lake water with sinking shapes, dramatic light",
+      "tight shot of layered oil shale, stark light",
+      "close-up of a fossil turtle tail touching another shell, cold light"
+    ]
+  },
+  {
+    "id": "leatherback-turtle-throat-spines",
+    "photo_query": "leatherback turtle",
+    "title": "Look inside a leatherback turtle's mouth #shorts",
+    "description": "Leatherback turtles have throats lined with hundreds of backward-pointing spines to grip slippery jellyfish. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "leatherback",
+      "sea turtle",
+      "jellyfish",
+      "ocean",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "Look inside a leatherback turtle's mouth and you'll see a nightmare. Its throat is lined with hundreds of backward-pointing spines, running all the way down to its stomach. Leatherbacks eat jellyfish, which are mostly water. The spines grip the slippery prey while the turtle squeezes the water back out. Nothing it swallows can slide back up. To survive, it may eat its own body weight in jellyfish every day.",
+    "captions": [
+      "Look inside.",
+      "Hundreds of spines.",
+      "All the way down.",
+      "Nothing comes back.",
+      "Its weight in jellyfish."
+    ],
+    "image_prompts": [
+      "extreme close-up of a leatherback turtle's open mouth lined with spines, harsh light",
+      "macro of pink backward-pointing throat spines, high contrast",
+      "close-up of a leatherback head biting a jellyfish, dramatic light",
+      "tight shot of a translucent jellyfish in dark water, stark light",
+      "close-up of a leatherback turtle eye underwater, cold light"
+    ]
+  },
+  {
+    "id": "egg-eating-snake",
+    "photo_query": "dasypeltis",
+    "title": "This snake crushes eggs inside its own neck #shorts",
+    "description": "The African egg-eating snake swallows eggs whole, cracks them with bony spikes from its spine, and spits out the shell. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "egg-eating snake",
+      "snake",
+      "africa",
+      "reptile",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "This snake swallows eggs bigger than its own head, then crushes them in its neck. The African egg-eating snake has almost no teeth. It unhinges its jaws and stretches over the egg like a sock. Once the egg reaches its throat, sharp bony spikes from its spine pierce the shell. Muscles squeeze it flat, the yolk slides down, and the snake vomits up a neat folded pellet of shell.",
+    "captions": [
+      "Bigger than its head.",
+      "Jaws unhinged.",
+      "Spikes from the spine.",
+      "Crushed in the neck.",
+      "Shell vomited up."
+    ],
+    "image_prompts": [
+      "extreme close-up of a snake's stretched jaws around a white egg, harsh light",
+      "macro of thin snake skin stretched over an egg, high contrast",
+      "close-up of a bulging snake neck, dramatic light",
+      "tight shot of a crushed folded eggshell pellet, stark light",
+      "close-up of a small brown snake's eye, cold light"
+    ]
+  },
+  {
+    "id": "spider-tailed-horned-viper",
+    "photo_query": "spider-tailed horned viper",
+    "title": "This snake's tail grew its own fake spider #shorts",
+    "description": "The spider-tailed horned viper of Iran wiggles a spider-shaped tail lure to trick birds into striking range. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "viper",
+      "snake",
+      "iran",
+      "lure",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "This snake's tail grew its own fake spider. The spider-tailed horned viper lives in the mountains of western Iran. Its tail ends in a bulb fringed with long, leggy scales. Hidden among the rocks, it wiggles that tail so it scuttles like a real spider. Hungry birds swoop down to grab it. The viper strikes, and the bird never leaves. Scientists didn't even describe it until 2006.",
+    "captions": [
+      "A fake spider.",
+      "On a snake's tail.",
+      "It wiggles.",
+      "Birds swoop in.",
+      "They never leave."
+    ],
+    "image_prompts": [
+      "extreme close-up of a viper tail tip shaped like a spider, harsh light",
+      "macro of a horned viper's eye and horn scales, high contrast",
+      "close-up of a camouflaged snake coiled on rock, dramatic light",
+      "tight shot of a small bird diving toward a rock, stark light",
+      "close-up of a viper striking with open fangs, cold light"
+    ]
+  },
+  {
+    "id": "dragonfly-nymph-mask-jaw",
+    "photo_query": "dragonfly nymph",
+    "title": "Baby dragonflies have a spring-loaded jaw #shorts",
+    "description": "Dragonfly nymphs hunt underwater with a hinged jaw that shoots out to spear tadpoles and small fish. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "dragonfly",
+      "nymph",
+      "insect",
+      "predator",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "Before it flies, a dragonfly is an underwater monster with a spring-loaded face. Dragonfly nymphs hide a hinged jaw folded beneath their head, called a mask. When prey swims close, it shoots forward in a fraction of a second and spears it with hooks. Tadpoles, worms, even small fish. The nymph breathes through gills inside its rear end, and can blast water out to jet away.",
+    "captions": [
+      "An underwater monster.",
+      "A hidden jaw.",
+      "Shoots out instantly.",
+      "Spears its prey.",
+      "Breathes through its rear."
+    ],
+    "image_prompts": [
+      "extreme close-up of a dragonfly nymph's extended hooked jaw, harsh light",
+      "macro of a dragonfly nymph head underwater, high contrast",
+      "close-up of a nymph grabbing a tadpole, dramatic light",
+      "tight shot of hooked mouthparts, stark light",
+      "close-up of a nymph in murky pond water, cold light"
+    ]
+  },
+  {
+    "id": "argonaut-detachable-arm",
+    "photo_query": "argonaut octopus",
+    "title": "This male octopus mates by sending away his arm #shorts",
+    "description": "Male argonauts detach a sperm-filled arm that swims to the female; naturalists once mistook these arms for parasitic worms. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "argonaut",
+      "octopus",
+      "ocean",
+      "cephalopod",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "The male argonaut mates by sending away part of his body. Argonauts are octopuses, and the males are tiny, a fraction of the female's size. To mate, a male snaps off a special arm loaded with sperm. The severed arm swims off on its own and wriggles into the female. When naturalists first found these arms inside females, they thought they were parasitic worms and gave them their own name.",
+    "captions": [
+      "He sends his arm.",
+      "A tiny male.",
+      "Snapped off.",
+      "It swims alone.",
+      "Mistaken for worms."
+    ],
+    "image_prompts": [
+      "extreme close-up of a tiny male octopus beside a large female, harsh light",
+      "macro of a detached octopus arm drifting, high contrast",
+      "close-up of a female argonaut with papery shell, dramatic light",
+      "tight shot of a writhing tentacle in dark water, stark light",
+      "close-up of an argonaut eye, cold light"
+    ]
+  },
+  {
+    "id": "black-footed-cat",
+    "photo_query": "black-footed cat",
+    "title": "The deadliest cat on Earth is smaller than a house cat #shorts",
+    "description": "Africa's black-footed cat succeeds in about 60% of its hunts and can kill over a dozen prey in one night. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "black-footed cat",
+      "wild cat",
+      "africa",
+      "predator",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "The deadliest cat on Earth is smaller than a house cat. Africa's black-footed cat weighs barely two kilos, but succeeds in around sixty percent of its hunts. Lions manage about a quarter. It stalks the night across southern Africa's grasslands, killing a rodent or bird roughly every fifty minutes. Ten to fourteen kills in a single night. It looks like a kitten. To a mouse, it's the end.",
+    "captions": [
+      "The deadliest cat.",
+      "Barely two kilos.",
+      "60% success.",
+      "A kill every 50 minutes.",
+      "14 in a night."
+    ],
+    "image_prompts": [
+      "extreme close-up of a small spotted wild cat's glowing eyes at night, harsh light",
+      "macro of a tiny cat's paw with dark sole, high contrast",
+      "close-up of a small cat pouncing in grass, dramatic light",
+      "tight shot of a wild cat with a mouse in its jaws, stark light",
+      "close-up of a black-footed cat's face, cold light"
+    ]
+  },
+  {
+    "id": "greater-noctule-bird-eating-bat",
+    "photo_query": "greater noctule bat",
+    "title": "Europe's biggest bat eats songbirds mid-air #shorts",
+    "description": "The greater noctule bat catches migrating songbirds in flight at night, proven by feathers found in its droppings. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "bat",
+      "greater noctule",
+      "birds",
+      "migration",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "Europe's biggest bat hunts songbirds in the dark, in mid-air. The greater noctule climbs high into the night sky during spring and autumn migrations. Small birds fly by night to avoid predators. The bat finds them anyway, snatches them on the wing, and eats them as it flies, dropping the wings. Scientists proved it by finding feathers in its droppings. Even in the dark, the birds aren't safe.",
+    "captions": [
+      "A bird-eating bat.",
+      "High in the night.",
+      "Snatched mid-air.",
+      "Wings dropped.",
+      "Feathers in droppings."
+    ],
+    "image_prompts": [
+      "extreme close-up of a bat's open fanged mouth, harsh light",
+      "macro of a bat wing membrane against night sky, high contrast",
+      "close-up of a bat seizing a small songbird mid-flight, dramatic light",
+      "tight shot of falling feathers in darkness, stark light",
+      "close-up of a large brown bat's face, cold light"
+    ]
+  },
+  {
+    "id": "titicaca-water-frog-die-off",
+    "photo_query": "titicaca water frog",
+    "title": "10,000 giant frogs were found dead in one river #shorts",
+    "description": "In 2016, over 10,000 Titicaca water frogs, the baggy-skinned 'scrotum frog', died in Peru's Coata River. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "titicaca water frog",
+      "frog",
+      "die-off",
+      "peru",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "In 2016, ten thousand giant frogs were found dead in a single Peruvian river. The Titicaca water frog lives only in and around Lake Titicaca. It's nicknamed the scrotum frog for its baggy, wrinkled skin, which it uses to breathe underwater. That skin made it fatally sensitive. Locals blamed pollution in the Coata River. The bodies stretched for miles along the riverbanks. Today, the species is endangered.",
+    "captions": [
+      "10,000 dead frogs.",
+      "One river.",
+      "Baggy breathing skin.",
+      "Fatally sensitive.",
+      "Bodies for miles."
+    ],
+    "image_prompts": [
+      "extreme close-up of a frog's baggy wrinkled skin, harsh light",
+      "macro of a large green frog's eye underwater, high contrast",
+      "close-up of dead frogs floating at a riverbank, dramatic light",
+      "tight shot of polluted murky water surface, stark light",
+      "close-up of a wrinkled frog in a researcher's hand, cold light"
+    ]
+  },
+  {
+    "id": "pinna-nobilis-pen-shell-die-off",
+    "photo_query": "pinna nobilis",
+    "title": "The Mediterranean's biggest shellfish is being wiped out #shorts",
+    "description": "Since 2016 a parasite has killed noble pen shells across the Mediterranean, leaving the species critically endangered. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "pen shell",
+      "pinna nobilis",
+      "mediterranean",
+      "die-off",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "The Mediterranean's biggest shellfish is being wiped out almost everywhere at once. The noble pen shell can grow over a metre tall, standing upright in seagrass for decades. In 2016, a parasite appeared in Spain and spread across the sea. It attacks their digestive glands. Whole populations died, some with every single shell killed. A species that survived for millions of years is now critically endangered.",
+    "captions": [
+      "Wiped out.",
+      "A metre tall.",
+      "A parasite spreads.",
+      "Every shell dead.",
+      "Critically endangered."
+    ],
+    "image_prompts": [
+      "extreme close-up of a giant fan-shaped shell standing in seagrass, harsh light",
+      "macro of a gaping empty pen shell, high contrast",
+      "close-up of dead shells scattered on the seabed, dramatic light",
+      "tight shot of a pen shell's open interior, stark light",
+      "close-up of seagrass with dead upright shells, cold light"
+    ]
+  },
+  {
+    "id": "bogong-moth-crash",
+    "photo_query": "bogong moth",
+    "title": "Billions of moths vanished from Australia's mountains #shorts",
+    "description": "Bogong moth numbers crashed after drought, emptying alpine caves and starving the mountain pygmy possum that depends on them. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "bogong moth",
+      "moth",
+      "australia",
+      "possum",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "Billions of moths used to flood Australia's mountains every summer. Then they vanished. Bogong moths migrate up to a thousand kilometres to rest in cool alpine caves, packed so tightly they carpet the walls. Then drought struck. By 2018, caves that once held millions were almost empty. The mountain pygmy possum depends on them to fatten up. Without the moths, possum mothers go hungry, and their babies starve.",
+    "captions": [
+      "Billions of moths.",
+      "Then they vanished.",
+      "Carpeting cave walls.",
+      "Caves empty.",
+      "Babies starve."
+    ],
+    "image_prompts": [
+      "extreme close-up of thousands of brown moths packed on cave rock, harsh light",
+      "macro of a single bogong moth's furry head, high contrast",
+      "close-up of an empty cave wall with a few moths, dramatic light",
+      "tight shot of a tiny possum with big eyes, stark light",
+      "close-up of a thin possum in alpine rocks, cold light"
+    ]
+  },
+  {
+    "id": "aral-sea-collapse",
+    "photo_query": "aral sea ship",
+    "title": "The world's 4th-largest lake almost disappeared #shorts",
+    "description": "Soviet irrigation drained the Aral Sea, stranding fishing boats in desert and leaving toxic dust storms behind. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "aral sea",
+      "lake",
+      "desert",
+      "disaster",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "The world's fourth-largest lake almost disappeared in a single lifetime. In the 1960s, the Soviet Union diverted the rivers feeding the Aral Sea to grow cotton. The water retreated so fast that fishing boats were left rusting in a brand-new desert. Native fish vanished as the water turned saltier than the ocean. Now storms whip toxic, pesticide-laced salt off the dry seabed. The ships are still there.",
+    "captions": [
+      "A lake vanishes.",
+      "Rivers diverted.",
+      "Boats in the desert.",
+      "Fish wiped out.",
+      "Toxic salt storms."
+    ],
+    "image_prompts": [
+      "extreme close-up of a rusting ship hull on cracked desert ground, harsh light",
+      "macro of cracked salt-crusted lakebed, high contrast",
+      "close-up of a corroded ship bow in sand, dramatic light",
+      "tight shot of white salt dust blowing, stark light",
+      "close-up of a dead fish skeleton in dry mud, cold light"
+    ]
+  },
+  {
+    "id": "gapeworm-bird-windpipe",
+    "photo_query": "syngamus trachea",
+    "title": "These worms live in a bird's windpipe, fused for life #shorts",
+    "description": "Gapeworms are Y-shaped red worms, male and female permanently joined, that suck blood in a bird's windpipe and can suffocate chicks. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "gapeworm",
+      "parasite",
+      "birds",
+      "worm",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "These worms live in a bird's windpipe, locked together in permanent mating. Gapeworms are bright red and shaped like a Y, because the male and female are fused for life. They latch onto the inside of a bird's windpipe and suck blood. As they swell, the bird struggles to breathe, stretching its neck and gaping its beak for air. Young chicks can suffocate. That's why they're called gapeworms.",
+    "captions": [
+      "In the windpipe.",
+      "Fused for life.",
+      "Sucking blood.",
+      "Gasping for air.",
+      "Chicks suffocate."
+    ],
+    "image_prompts": [
+      "extreme close-up of red Y-shaped worms inside a windpipe, harsh light",
+      "macro of a bright red forked worm, high contrast",
+      "close-up of a chick gaping its beak, dramatic light",
+      "tight shot of a bird stretching its neck to breathe, stark light",
+      "close-up of a struggling young bird's eye, cold light"
+    ]
+  },
+  {
+    "id": "ligula-tapeworm-fish",
+    "photo_query": "ligula intestinalis",
+    "title": "This tapeworm grows bigger than the fish's own guts #shorts",
+    "description": "Ligula tapeworms fill the body cavity of small fish, sterilise them and make them easy prey for birds, where the worm matures. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "tapeworm",
+      "parasite",
+      "fish",
+      "ligula",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "This tapeworm can grow bigger than the fish's own guts. Ligula worms hatch inside small freshwater fish and swell to fill the entire body cavity, pushing organs aside. The fish's belly bulges. It stops breeding. It turns sluggish and drifts near the surface, exactly where fish-eating birds can easily snatch it. Inside the bird, the worm matures within days and lays eggs. The fish was only ever bait.",
+    "captions": [
+      "Bigger than its guts.",
+      "Filling the body.",
+      "Belly bulging.",
+      "Drifting at the surface.",
+      "Only ever bait."
+    ],
+    "image_prompts": [
+      "extreme close-up of a white ribbon worm emerging from a fish belly, harsh light",
+      "macro of a small fish with a swollen bulging belly, high contrast",
+      "close-up of a sluggish fish near the water surface, dramatic light",
+      "tight shot of a grebe beak grabbing a fish, stark light",
+      "close-up of coiled tapeworm in dark water, cold light"
+    ]
+  },
+  {
+    "id": "crayfish-plague",
+    "photo_query": "white-clawed crayfish",
+    "title": "A water mould nearly wiped out Europe's crayfish #shorts",
+    "description": "Crayfish plague, carried harmlessly by American crayfish, can kill every native crayfish in a European river within weeks. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "crayfish",
+      "crayfish plague",
+      "europe",
+      "invasive",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "A single water mould nearly wiped out Europe's crayfish. Crayfish plague came from North America, carried harmlessly by American crayfish. European crayfish have no defence at all. The spores burrow into their shells, and infected crayfish stagger around in daylight before dying. Whole rivers can lose every crayfish within weeks. Since the 1800s, it has destroyed native populations across the continent. They are still dying today.",
+    "captions": [
+      "A deadly mould.",
+      "From America.",
+      "No defence.",
+      "Staggering in daylight.",
+      "Whole rivers emptied."
+    ],
+    "image_prompts": [
+      "extreme close-up of a crayfish claw with white fungal patches, harsh light",
+      "macro of a brown crayfish shell texture, high contrast",
+      "close-up of a crayfish on its back on a riverbed, dramatic light",
+      "tight shot of dead crayfish in clear shallow water, stark light",
+      "close-up of a red American crayfish's face, cold light"
+    ]
+  },
+  {
+    "id": "serengeti-lion-distemper",
+    "photo_query": "serengeti lion",
+    "title": "A dog virus killed a third of the Serengeti's lions #shorts",
+    "description": "In 1994, canine distemper spread from domestic dogs into Serengeti lions, causing seizures and killing about a thousand. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "lion",
+      "serengeti",
+      "distemper",
+      "virus",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "In 1994, a dog virus killed a third of the Serengeti's lions. Canine distemper spread from village dogs, probably through hyenas, into the lion population. Infected lions twitched with uncontrollable seizures. Some wandered aimlessly, unable to hunt. Around a thousand died in a matter of months. A disease of household pets had cut down the top predator of the plains. The king of beasts had no defence.",
+    "captions": [
+      "A third of the lions.",
+      "From village dogs.",
+      "Seizures.",
+      "Unable to hunt.",
+      "A thousand dead."
+    ],
+    "image_prompts": [
+      "extreme close-up of a lion's twitching face, harsh light",
+      "macro of a lion's glazed eye, high contrast",
+      "close-up of a thin lion lying in dry grass, dramatic light",
+      "tight shot of a village dog's face, stark light",
+      "close-up of a lion's mane against dark sky, cold light"
+    ]
   }
 ]
