@@ -1083,5 +1083,780 @@
       "tight shot of a village dog's face, stark light",
       "close-up of a lion's mane against dark sky, cold light"
     ]
+  },
+  {
+    "id": "strongyloides-autoinfection",
+    "photo_query": "strongyloides stercoralis",
+    "title": "This worm can live inside you for 50 years #shorts",
+    "description": "Strongyloides threadworms reinfect their own host from inside the gut, so infections can last for decades. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "strongyloides",
+      "threadworm",
+      "parasite",
+      "worm",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "This worm can live inside you for over fifty years. Strongyloides larvae burrow in through bare skin, ride your blood to the lungs, get coughed up and swallowed. Then comes the trick: its offspring hatch in your gut and burrow straight back through your own intestine wall. Prisoners of war still carried it decades later. Give an infected person steroids, and the worms swarm through every organ.",
+    "captions": [
+      "Fifty years inside you.",
+      "In through bare skin.",
+      "Coughed up, swallowed.",
+      "It reinfects you.",
+      "Every organ."
+    ],
+    "image_prompts": [
+      "extreme macro of a thin translucent worm on human skin, harsh light",
+      "close-up of a bare foot in wet mud, dramatic side light",
+      "macro of a worm larva inside a blood vessel, high contrast",
+      "tight shot of a coiled worm in intestinal tissue, stark light",
+      "extreme close-up of a pale feverish face, cold light"
+    ]
+  },
+  {
+    "id": "hookworm-bare-feet",
+    "photo_query": "hookworm",
+    "title": "Walk barefoot and this worm drinks your blood #shorts",
+    "description": "Hookworm larvae burrow through bare feet and end up biting into the intestine wall to drink blood. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "hookworm",
+      "parasite",
+      "worm",
+      "blood",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "Half a billion people have worms drinking their blood right now. Hookworm larvae wait in warm soil and burrow straight through bare feet. They ride your bloodstream to your lungs, crawl up your windpipe, and get swallowed. In your gut they bite into the wall with hooked teeth and feed. Hundreds at once drain enough blood to cause anemia. Children stop growing. It all starts with one barefoot step.",
+    "captions": [
+      "Drinking your blood.",
+      "Through bare feet.",
+      "Up the windpipe.",
+      "Hooked teeth.",
+      "One barefoot step."
+    ],
+    "image_prompts": [
+      "extreme macro of a hookworm mouth with curved teeth, harsh light",
+      "close-up of a bare foot stepping in warm soil, dramatic light",
+      "macro of tiny larvae on skin, high contrast",
+      "tight shot of worms attached to red intestinal tissue, stark light",
+      "extreme close-up of a pale child eye, cold light"
+    ]
+  },
+  {
+    "id": "gnathostoma-creeping-worm",
+    "photo_query": "gnathostoma",
+    "title": "Raw fish can give you a worm that crawls under your skin for years #shorts",
+    "description": "Gnathostoma larvae from raw fish wander under the skin for years and can reach the eye or brain. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "gnathostoma",
+      "parasite",
+      "raw fish",
+      "worm",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "A single bite of raw fish can put a wandering worm under your skin for years. Gnathostoma larvae hide in the flesh of freshwater fish. Swallow one and it drills out through your stomach wall. Then it wanders. Red, itchy swellings appear and vanish as it moves, sometimes for a decade. Most stay in the skin. Some find the eye. And a few crawl into the spinal cord and brain.",
+    "captions": [
+      "One bite of raw fish.",
+      "Through the stomach wall.",
+      "It wanders.",
+      "Into the eye.",
+      "Into the brain."
+    ],
+    "image_prompts": [
+      "extreme close-up of raw fish flesh with a tiny coiled worm, harsh light",
+      "macro of a spiny worm head, high contrast",
+      "close-up of a red moving swelling under skin, dramatic light",
+      "extreme close-up of a bloodshot human eye, stark light",
+      "tight shot of a brain scan glowing on a lightbox, cold light"
+    ]
+  },
+  {
+    "id": "giant-roundworm-ascaris",
+    "photo_query": "ascaris lumbricoides",
+    "title": "Almost a billion people carry this foot-long worm #shorts",
+    "description": "Ascaris roundworms grow up to 35 cm in the human gut, and heavy infections can block the intestine completely. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "ascaris",
+      "roundworm",
+      "parasite",
+      "worm",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "Nearly a billion people carry a worm that can grow as long as your forearm. Ascaris eggs are swallowed from dirty soil or food. The larvae hatch, burrow through your gut, tour your liver and lungs, then get coughed up and swallowed again. Back in the intestine they grow to thirty-five centimetres. One female lays two hundred thousand eggs a day. Enough of them knot together and block your gut completely.",
+    "captions": [
+      "Long as your forearm.",
+      "Swallowed from soil.",
+      "Through liver and lungs.",
+      "200,000 eggs a day.",
+      "A knotted blockage."
+    ],
+    "image_prompts": [
+      "extreme close-up of a long pale roundworm, harsh light",
+      "macro of dirty soil on fingertips, dramatic light",
+      "close-up of a worm larva in lung tissue, high contrast",
+      "macro of thousands of microscopic eggs, stark light",
+      "tight shot of a tangled mass of pale worms, cold light"
+    ]
+  },
+  {
+    "id": "deer-ked",
+    "photo_query": "lipoptena cervi",
+    "title": "This fly snaps off its own wings and burrows into fur forever #shorts",
+    "description": "Deer keds land on a host, shed their wings, and spend the rest of their lives drinking blood in its fur. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "deer ked",
+      "louse fly",
+      "parasite",
+      "deer",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "This fly lands on a deer and immediately snaps off its own wings. It never needs them again. The deer ked crawls down into the fur on flattened, clawed legs and drinks blood for the rest of its life. A single moose can carry over ten thousand. Females do not even lay eggs. They grow one larva inside their bodies and give birth to it fully grown. Sometimes they land on hikers.",
+    "captions": [
+      "It snaps off its wings.",
+      "Into the fur.",
+      "Drinking blood for life.",
+      "Ten thousand on one moose.",
+      "Sometimes on hikers."
+    ],
+    "image_prompts": [
+      "extreme macro of a flat brown fly with clawed legs, harsh light",
+      "macro of a fly with broken wing stubs on fur, high contrast",
+      "close-up of a deer neck crawling with tiny flies, dramatic light",
+      "tight shot of a moose eye surrounded by parasites, stark light",
+      "extreme close-up of a fly crawling on a human hairline, cold light"
+    ]
+  },
+  {
+    "id": "lampsilis-mussel-fish-lure",
+    "photo_query": "lampsilis mussel",
+    "title": "This mussel grows a fake fish to infect real ones #shorts",
+    "description": "Lampsilis mussels wave a lure shaped like a minnow, then blast their larvae onto the gills of the fish that bites. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "mussel",
+      "lampsilis",
+      "parasite",
+      "fish",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "This freshwater mussel grows a fake fish out of its own flesh. The lure even has eyespots and a fin, and it twitches like a swimming minnow. When a hungry bass lunges and bites, the mussel blasts a cloud of larvae straight into its mouth. They clamp onto the fish's gills and live as parasites, feeding on it for weeks. Then they drop off, ready to become mussels themselves.",
+    "captions": [
+      "A fake fish.",
+      "Eyespots and a fin.",
+      "A bass bites.",
+      "Larvae blast out.",
+      "Clamped to its gills."
+    ],
+    "image_prompts": [
+      "extreme close-up of a mussel lure shaped like a small fish, harsh light",
+      "macro of a fake eyespot on mussel flesh, high contrast",
+      "tight shot of a bass mouth lunging, dramatic light",
+      "macro of a white cloud of larvae in water, stark light",
+      "extreme close-up of red fish gills dotted with tiny clams, cold light"
+    ]
+  },
+  {
+    "id": "spitting-spider",
+    "photo_query": "scytodes",
+    "title": "This spider spits venomous glue #shorts",
+    "description": "Spitting spiders pin their prey by spraying a zigzag of venom-laced silk from their fangs. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "spitting spider",
+      "scytodes",
+      "spider",
+      "venom",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "This spider does not chase or weave. It spits. The spitting spider creeps within range, then sprays two streams of venom-laced glue from its fangs, swinging them side to side. The silk lands in a zigzag across its prey, pinning it to the floor in a fraction of a second. The glue shrinks as it dries. Then the spider walks over and bites. It probably lives in your house.",
+    "captions": [
+      "It spits.",
+      "Venom-laced glue.",
+      "A zigzag net.",
+      "Pinned in an instant.",
+      "It lives in your house."
+    ],
+    "image_prompts": [
+      "extreme macro of a spotted spider with a domed back, harsh light",
+      "macro of spider fangs with glistening liquid, high contrast",
+      "close-up of zigzag silk across a trapped insect, dramatic light",
+      "tight shot of a spider leaning over pinned prey, stark light",
+      "extreme close-up of a spider on a bedroom wall, cold light"
+    ]
+  },
+  {
+    "id": "pirate-spider",
+    "photo_query": "mimetidae",
+    "title": "This spider hunts other spiders by faking a trapped insect #shorts",
+    "description": "Pirate spiders creep onto other spiders' webs, pluck the threads to lure the owner close, then bite. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "pirate spider",
+      "mimetidae",
+      "spider",
+      "predator",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "This spider hunts only other spiders, and it uses their own webs against them. The pirate spider creeps onto a web and plucks the silk, faking the vibration of a trapped insect or a waiting mate. The owner rushes over to collect its meal. Instead it gets a fast bite of venom that paralyses it almost at once. Then the pirate settles in and eats the homeowner.",
+    "captions": [
+      "It hunts spiders.",
+      "It plucks the web.",
+      "Faking a trapped insect.",
+      "One fast bite.",
+      "It eats the owner."
+    ],
+    "image_prompts": [
+      "extreme macro of a spiny-legged spider on a web, harsh light",
+      "macro of a spider leg plucking a silk thread, high contrast",
+      "close-up of an orb weaver rushing across its web, dramatic light",
+      "tight shot of two spiders locked together, stark light",
+      "extreme close-up of a spider feeding on another spider, cold light"
+    ]
+  },
+  {
+    "id": "cuckoo-wasp",
+    "photo_query": "cuckoo wasp",
+    "title": "This jewel-bright wasp feeds its young on other wasps' babies #shorts",
+    "description": "Cuckoo wasps sneak eggs into other wasps' nests, where their larvae eat the host young, and they roll into armoured balls when attacked. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "cuckoo wasp",
+      "chrysididae",
+      "wasp",
+      "parasite",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "This glittering wasp is a baby killer. The cuckoo wasp sneaks into the nest of another wasp or bee and lays an egg beside the owner's young. When it hatches, its larva eats the host baby alive, then finishes the food stored for it. If the owner catches the intruder, the cuckoo wasp curls into an armoured ball that stings cannot pierce, and waits. Its shell shines like a jewel.",
+    "captions": [
+      "A baby killer.",
+      "Sneaking into nests.",
+      "It eats the host alive.",
+      "An armoured ball.",
+      "Shining like a jewel."
+    ],
+    "image_prompts": [
+      "extreme macro of a metallic green and red wasp, harsh light",
+      "macro of a wasp entering a mud nest hole, high contrast",
+      "close-up of a pale larva in a nest cell, dramatic light",
+      "tight shot of a wasp curled into a shiny ball, stark light",
+      "extreme close-up of iridescent wasp armour, cold light"
+    ]
+  },
+  {
+    "id": "pea-crab",
+    "photo_query": "pea crab",
+    "title": "This tiny crab spends its whole life inside a living oyster #shorts",
+    "description": "Female pea crabs live inside oysters and mussels, stealing food from their gills and never leaving. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "pea crab",
+      "oyster",
+      "parasite",
+      "crab",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "Open the wrong oyster and you'll find a crab living inside it. Pea crabs slip into oysters and mussels while young. The female never leaves. She sits in the shell's breathing chamber and steals food straight off her host's gills, scarring them as she feeds. Trapped inside, her own shell goes soft and pale. The oyster grows weaker and thinner. She spends her entire life inside her living prison.",
+    "captions": [
+      "A crab inside an oyster.",
+      "She never leaves.",
+      "Stealing from its gills.",
+      "Her shell goes soft.",
+      "A living prison."
+    ],
+    "image_prompts": [
+      "extreme close-up of a tiny pale crab inside an open oyster, harsh light",
+      "macro of oyster gills with a crab claw, high contrast",
+      "close-up of a soft translucent crab shell, dramatic light",
+      "tight shot of a thin damaged oyster, stark light",
+      "extreme close-up of a crab eye peering from a shell, cold light"
+    ]
+  },
+  {
+    "id": "northern-pike",
+    "photo_query": "northern pike",
+    "title": "Baby ducks vanish from below because of this fish #shorts",
+    "description": "Northern pike are ambush predators that eat ducklings, frogs, and each other. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "northern pike",
+      "pike",
+      "predator",
+      "fish",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "Ducklings on quiet lakes vanish from below, pulled under in a single splash. The culprit is the northern pike, an ambush predator with hundreds of backward-pointing teeth. It hangs motionless in the weeds, then strikes faster than you can blink. Frogs, voles and small birds all go down whole. But its favourite prey might be other pike. Young pike are eaten by bigger ones so often that cannibalism shapes entire populations.",
+    "captions": [
+      "Pulled under.",
+      "Backward-pointing teeth.",
+      "Strikes in a blink.",
+      "Swallowed whole.",
+      "It eats its own kind."
+    ],
+    "image_prompts": [
+      "extreme close-up of a pike mouth full of needle teeth, harsh light",
+      "tight shot of a duckling on dark water, dramatic light",
+      "macro of a pike eye in weeds, high contrast",
+      "close-up of a pike jaw closing on a frog, stark light",
+      "extreme close-up of a pike swallowing a smaller pike, cold light"
+    ]
+  },
+  {
+    "id": "red-fox-surplus-killing",
+    "photo_query": "red fox",
+    "title": "A fox kills every hen in the coop, then takes just one #shorts",
+    "description": "Red foxes surplus-kill when trapped prey keeps triggering their hunting instinct, leaving a coop full of bodies. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "red fox",
+      "fox",
+      "surplus killing",
+      "chickens",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "A fox gets into a henhouse and kills every single bird. Then it carries off just one. This is surplus killing. In the wild, prey scatters and the hunt ends. But trapped hens keep panicking, flapping and running, and every movement triggers the kill instinct again. The fox cannot stop. Farmers find dozens of untouched bodies by morning. It was not cruelty. It planned to come back and cache them.",
+    "captions": [
+      "Every bird killed.",
+      "It takes one.",
+      "Panic triggers it.",
+      "It cannot stop.",
+      "Dozens by morning."
+    ],
+    "image_prompts": [
+      "extreme close-up of a red fox face with bared teeth, harsh light",
+      "tight shot of a fox eye in darkness, high contrast",
+      "close-up of scattered feathers on straw, dramatic light",
+      "macro of a fox paw on a henhouse floor, stark light",
+      "tight shot of a fox carrying a hen into the night, cold light"
+    ]
+  },
+  {
+    "id": "gelada-pregnancy-termination",
+    "photo_query": "gelada",
+    "title": "When a new male takes over, these monkeys end their pregnancies #shorts",
+    "description": "In wild geladas, about 80% of pregnant females terminate their pregnancies after a new male takes over the group. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "gelada",
+      "monkey",
+      "primate",
+      "bruce effect",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "When a new male takes over a gelada family, most of the pregnant females lose their babies within weeks. Scientists in Ethiopia found around eighty percent terminate their pregnancies. It is not an accident. New males often kill infants fathered by their rivals. Ending a doomed pregnancy early saves the mother months of wasted effort. Her body makes the decision for her. Then she can breed with the killer.",
+    "captions": [
+      "A new male arrives.",
+      "Pregnancies end.",
+      "Eighty percent.",
+      "He kills rival babies.",
+      "Her body decides."
+    ],
+    "image_prompts": [
+      "extreme close-up of a gelada baring long fangs, harsh light",
+      "tight shot of a gelada red chest patch, high contrast",
+      "close-up of a female gelada face, dramatic light",
+      "macro of a gelada eye, stark light",
+      "tight shot of a male gelada staring down, cold light"
+    ]
+  },
+  {
+    "id": "haasts-eagle",
+    "photo_query": "haast eagle",
+    "title": "This eagle killed prey fifteen times its own weight #shorts",
+    "description": "Haast's eagle of New Zealand had tiger-sized talons and hunted moa, giant birds far heavier than itself. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "haasts eagle",
+      "eagle",
+      "moa",
+      "extinct",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "New Zealand was once ruled by an eagle that killed birds fifteen times its own weight. Haast's eagle had talons as big as a tiger's claws. It hunted moa, flightless giants up to three metres tall. It struck the pelvis at up to eighty kilometres an hour, then drove its other talon through the skull. When humans wiped out the moa, the eagle starved. It vanished about six hundred years ago.",
+    "captions": [
+      "Fifteen times its weight.",
+      "Tiger-sized talons.",
+      "Three-metre prey.",
+      "Through the skull.",
+      "It starved."
+    ],
+    "image_prompts": [
+      "extreme close-up of huge eagle talons, harsh light",
+      "tight shot of a fierce eagle eye, high contrast",
+      "close-up of a giant moa head, dramatic light",
+      "macro of a hooked beak dripping, stark light",
+      "tight shot of an eagle skull in a museum, cold light"
+    ]
+  },
+  {
+    "id": "dodo-extinction",
+    "photo_query": "dodo",
+    "title": "The dodo was wiped out in under a century #shorts",
+    "description": "Dodos were first described by Dutch sailors in 1598 and the last confirmed sighting was in 1662. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "dodo",
+      "extinction",
+      "mauritius",
+      "bird",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "The dodo went from discovered to extinct in about sixty years. Dutch sailors reached Mauritius in 1598 and found a fat, flightless bird with no fear of humans. Sailors clubbed them for food. But the real killers came off the ships with them: rats, pigs and monkeys that ate the eggs from every ground nest. The last confirmed sighting was in 1662. Nobody noticed it was gone.",
+    "captions": [
+      "Sixty years.",
+      "No fear of humans.",
+      "Clubbed for food.",
+      "Every egg eaten.",
+      "Nobody noticed."
+    ],
+    "image_prompts": [
+      "extreme close-up of a dodo face with a hooked beak, harsh light",
+      "tight shot of a dodo eye, high contrast",
+      "close-up of a rat over a cracked egg, dramatic light",
+      "macro of a single dodo egg in a ground nest, stark light",
+      "tight shot of a dodo skeleton in a dark museum, cold light"
+    ]
+  },
+  {
+    "id": "eastern-brown-snake",
+    "photo_query": "eastern brown snake",
+    "title": "This snake's venom stops your blood from clotting #shorts",
+    "description": "Eastern brown snakes cause most snakebite deaths in Australia; their venom uses up the clotting factors in blood. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "eastern brown snake",
+      "snake",
+      "venom",
+      "australia",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "Australia's deadliest snake does not make you go numb. It makes you bleed. The eastern brown snake causes more snakebite deaths there than any other species. Its venom triggers clotting everywhere at once, using up your blood's ability to clot at all. Victims can collapse within minutes. Then they bleed from the gums and the bite. It lives in farmland and suburbs, right where people walk.",
+    "captions": [
+      "Australia's deadliest.",
+      "It makes you bleed.",
+      "Clotting runs out.",
+      "Collapse in minutes.",
+      "Right in the suburbs."
+    ],
+    "image_prompts": [
+      "extreme close-up of a brown snake head with dark eye, harsh light",
+      "macro of snake fangs, high contrast",
+      "close-up of a snake raised in an S-shape, dramatic light",
+      "tight shot of two puncture marks on skin, stark light",
+      "extreme close-up of a snake tongue in dry grass, cold light"
+    ]
+  },
+  {
+    "id": "hells-fire-anemone",
+    "photo_query": "actinodendron",
+    "title": "Brush this sea anemone and your skin can die #shorts",
+    "description": "The hell's fire anemone has stinging cells strong enough to cause burning pain and skin ulcers in humans. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "hells fire anemone",
+      "anemone",
+      "sting",
+      "reef",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "This sea anemone looks like soft brown seaweed. Touch it and your skin can rot. The hell's fire anemone of the Indo-Pacific is covered in stinging cells that fire microscopic harpoons of venom. Divers who brush against it describe intense burning pain. Over the next days, the skin can blister and ulcerate, sometimes leaving deep wounds that take weeks to heal. It hides perfectly on the reef.",
+    "captions": [
+      "Looks like seaweed.",
+      "Your skin can rot.",
+      "Microscopic harpoons.",
+      "Burning pain.",
+      "Hiding on the reef."
+    ],
+    "image_prompts": [
+      "extreme close-up of branching brown anemone tentacles, harsh light",
+      "macro of stinging cells firing, high contrast",
+      "tight shot of a diver glove brushing a tentacle, dramatic light",
+      "close-up of a red blistered welt on skin, stark light",
+      "extreme close-up of anemone tentacles in dark water, cold light"
+    ]
+  },
+  {
+    "id": "dumb-cane-dieffenbachia",
+    "photo_query": "dieffenbachia",
+    "title": "This house plant shoots needles into your mouth #shorts",
+    "description": "Dieffenbachia, the dumb cane, fires calcium oxalate needles into the mouth and can make the tongue swell. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "dieffenbachia",
+      "dumb cane",
+      "houseplant",
+      "poisonous plant",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "One of the most common house plants on Earth fires needles into your mouth. Dieffenbachia leaves are packed with cells that shoot tiny crystal needles when chewed. They stab into your tongue and throat and inject irritants. The burning is instant. The tongue can swell so badly that speaking becomes impossible, which is why it is called dumb cane. It might be sitting in your living room right now.",
+    "captions": [
+      "A common house plant.",
+      "Crystal needles.",
+      "Into your tongue.",
+      "You cannot speak.",
+      "In your living room."
+    ],
+    "image_prompts": [
+      "extreme close-up of a spotted green dieffenbachia leaf, harsh light",
+      "macro of needle crystals under a microscope, high contrast",
+      "close-up of a torn leaf dripping sap, dramatic light",
+      "tight shot of a swollen red tongue, stark light",
+      "extreme close-up of a leaf in a dark room, cold light"
+    ]
+  },
+  {
+    "id": "dolls-eyes-baneberry",
+    "photo_query": "white baneberry",
+    "title": "This plant grows berries that look like eyeballs #shorts",
+    "description": "Doll's eyes, or white baneberry, has berries that look like eyeballs and contain toxins that act on the heart. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "dolls eyes",
+      "baneberry",
+      "poisonous plant",
+      "berries",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "In North American forests, a plant grows clusters of eyeballs. Doll's eyes berries are white with a single black pupil, each on a bright red stalk. They look like they are staring at you. They are also some of the most poisonous berries in the woods. Their toxins act directly on heart muscle. A handful can cause burning in the mouth, dizziness and cardiac arrest. Children are drawn to them.",
+    "captions": [
+      "A plant of eyeballs.",
+      "Staring at you.",
+      "Poisonous berries.",
+      "Toxins hit the heart.",
+      "Children are drawn to them."
+    ],
+    "image_prompts": [
+      "extreme close-up of white berries with black pupils on red stalks, harsh light",
+      "macro of a single eyeball-like berry, high contrast",
+      "close-up of a berry cluster in dark forest, dramatic light",
+      "tight shot of a small hand reaching for berries, stark light",
+      "extreme close-up of the berries staring from shadow, cold light"
+    ]
+  },
+  {
+    "id": "gifblaar-poison-leaf",
+    "photo_query": "dichapetalum cymosum",
+    "title": "This plant makes the same poison used to kill rats #shorts",
+    "description": "Gifblaar, a South African shrub, contains fluoroacetate and is one of the region's deadliest plants for cattle. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "gifblaar",
+      "poisonous plant",
+      "cattle",
+      "south africa",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "In South Africa grows a shrub that makes the same poison humans use to kill rats. Gifblaar, meaning poison leaf, is loaded with fluoroacetate. It sprouts fresh green leaves in spring before the grass, so hungry cattle eat it first. A few mouthfuls can kill a cow. The poison shuts down how cells make energy. Animals often seem fine, then drop dead from heart failure when they start walking.",
+    "captions": [
+      "Rat poison in a leaf.",
+      "Green before the grass.",
+      "Cattle eat it first.",
+      "A few mouthfuls.",
+      "They drop dead."
+    ],
+    "image_prompts": [
+      "extreme close-up of glossy green poison leaves, harsh light",
+      "macro of a cow tongue wrapping a leaf, high contrast",
+      "tight shot of a cow eye, dramatic light",
+      "close-up of a cow collapsing in dry grass, stark light",
+      "extreme close-up of a leaf under a cold sky, cold light"
+    ]
+  },
+  {
+    "id": "funeral-bell-galerina",
+    "photo_query": "galerina marginata",
+    "title": "This little brown mushroom carries the death cap poison #shorts",
+    "description": "Galerina marginata, the funeral bell, contains the same amatoxins as the death cap and grows on rotting wood. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "galerina",
+      "funeral bell",
+      "mushroom",
+      "poisonous",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "One of the deadliest mushrooms in the world looks like nothing at all. The funeral bell is a small brown mushroom that grows on rotting logs. It contains the same toxins as the death cap. Foragers mistake it for edible honey mushrooms or magic mushrooms. Symptoms take hours to arrive, then seem to pass. Meanwhile the toxin is silently destroying the liver. Its name is a warning.",
+    "captions": [
+      "It looks like nothing.",
+      "Death cap toxin.",
+      "Mistaken for food.",
+      "Symptoms seem to pass.",
+      "Its name is a warning."
+    ],
+    "image_prompts": [
+      "extreme close-up of small brown mushrooms on a rotting log, harsh light",
+      "macro of mushroom gills, high contrast",
+      "close-up of a hand picking a mushroom, dramatic light",
+      "tight shot of mushrooms in a frying pan, stark light",
+      "extreme close-up of a mushroom cap in darkness, cold light"
+    ]
+  },
+  {
+    "id": "poison-fire-coral-fungus",
+    "photo_query": "trichoderma cornu-damae",
+    "title": "This red fungus can make your skin peel and your brain shrink #shorts",
+    "description": "Poison fire coral fungus causes organ failure, skin peeling, hair loss and brain shrinkage when eaten. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "poison fire coral",
+      "fungus",
+      "mushroom",
+      "poisonous",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "This blood-red fungus looks like fingers reaching from the ground. Eat it and your body starts falling apart. Poison fire coral contains toxins that cause organ failure. Survivors have lost their hair and watched the skin peel from their faces. Brain scans have shown parts of the brain shrinking. Experts even warn against touching it with bare hands. It has recently spread far beyond Japan and Korea.",
+    "captions": [
+      "Fingers from the ground.",
+      "Organ failure.",
+      "Skin peels away.",
+      "The brain shrinks.",
+      "Do not touch it."
+    ],
+    "image_prompts": [
+      "extreme close-up of red finger-like fungus from soil, harsh light",
+      "macro of the fungus surface, high contrast",
+      "close-up of red fungus fingers in dark forest, dramatic light",
+      "tight shot of a bare hand hovering over it, stark light",
+      "extreme close-up of crimson fungus tips, cold light"
+    ]
+  },
+  {
+    "id": "roridula-assassin-bug-plant",
+    "photo_query": "roridula",
+    "title": "This plant digests insects using bug poop #shorts",
+    "description": "Roridula traps insects on sticky hairs but cannot digest them, so assassin bugs eat the prey and the plant absorbs their droppings. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "roridula",
+      "carnivorous plant",
+      "assassin bug",
+      "plant",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "This plant catches insects but cannot digest them. So it hired killers. Roridula is covered in sticky hairs that glue flies and bees in place. Then special assassin bugs, immune to the glue, walk across the leaves and stab the struggling prey with their beaks, sucking them dry. The bugs poop on the leaves. The plant absorbs nutrients from that. The victims die slowly, waiting for their executioner.",
+    "captions": [
+      "It catches but cannot digest.",
+      "It hired killers.",
+      "Glued in place.",
+      "Stabbed and sucked dry.",
+      "It eats their poop."
+    ],
+    "image_prompts": [
+      "extreme close-up of sticky glistening plant hairs with a trapped fly, harsh light",
+      "macro of an assassin bug beak, high contrast",
+      "close-up of a bug walking over sticky leaves, dramatic light",
+      "tight shot of a bug stabbing a trapped insect, stark light",
+      "extreme close-up of drops of glue on a leaf, cold light"
+    ]
+  },
+  {
+    "id": "beebe-blackbird-fall",
+    "photo_query": "red-winged blackbird",
+    "title": "Five thousand birds fell dead from the sky on New Year's Eve #shorts",
+    "description": "On New Year's Eve 2010, about 5,000 red-winged blackbirds fell dead on Beebe, Arkansas, killed by blunt trauma. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "blackbirds",
+      "mass death",
+      "arkansas",
+      "birds",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "On New Year's Eve 2010, it rained dead birds on a town in Arkansas. About five thousand red-winged blackbirds fell from the dark sky onto streets, roofs and lawns. Tests found blunt force trauma. The likely cause was fireworks. The explosions startled a huge roosting flock into the air at night. Blackbirds see poorly in the dark. They flew blind, crashing into houses, trees and each other.",
+    "captions": [
+      "It rained dead birds.",
+      "Five thousand.",
+      "Blunt force trauma.",
+      "Startled at night.",
+      "They flew blind."
+    ],
+    "image_prompts": [
+      "extreme close-up of a dead blackbird on a road, harsh light",
+      "tight shot of a red wing patch on black feathers, high contrast",
+      "close-up of fireworks bursting over dark sky, dramatic light",
+      "macro of a bird eye in darkness, stark light",
+      "tight shot of dead birds on a frosted lawn, cold light"
+    ]
+  },
+  {
+    "id": "great-barrier-reef-2016-bleaching",
+    "photo_query": "coral bleaching",
+    "title": "A heatwave killed a third of the Great Barrier Reef's coral in months #shorts",
+    "description": "The 2016 marine heatwave bleached the Great Barrier Reef and killed about 30% of its shallow-water corals. #shorts #nature #facts #didyouknow",
+    "tags": [
+      "great barrier reef",
+      "coral bleaching",
+      "coral",
+      "heatwave",
+      "nature",
+      "facts",
+      "didyouknow",
+      "shorts"
+    ],
+    "script": "In 2016, a marine heatwave killed about a third of the Great Barrier Reef's coral in a matter of months. Corals live with algae inside their tissue that feed them. When water gets too hot, the coral spits them out and turns bone white. That is bleaching. It is starvation. In the hottest north, entire reefs died and were coated in slime and algae. It has happened again since.",
+    "captions": [
+      "A third of the coral.",
+      "Too-hot water.",
+      "Bone white.",
+      "Starving.",
+      "It happened again."
+    ],
+    "image_prompts": [
+      "extreme close-up of bone-white bleached coral, harsh light",
+      "macro of coral polyps fading, high contrast",
+      "close-up of white coral against blue water, dramatic light",
+      "tight shot of dead coral coated in brown algae, stark light",
+      "extreme close-up of a single bleached coral branch, cold light"
+    ]
   }
 ]
