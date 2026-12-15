@@ -350,14 +350,30 @@ def find_topic(topics, topic_id):
 # --------------------------------------------------------------------------- #
 # generation steps
 # --------------------------------------------------------------------------- #
-def make_narration(script, out_path):
-    run([sys.executable, "-m", "edge_tts", "--voice", VOICE,
-         f"--rate={VOICE_RATE}", f"--pitch={VOICE_PITCH}",
-         "--text", script, "--write-media", out_path])
-    return ffprobe_duration(out_path)
+def make_narration(script, out_path, waits=(15, 30, 60, 120, 240)):
+    """edge-tts with backoff: the service often drops the connection mid-request."""
+    for wait in (*waits, None):
+        try:
+            run([sys.executable, "-m", "edge_tts", "--voice", VOICE,
+                 f"--rate={VOICE_RATE}", f"--pitch={VOICE_PITCH}",
+                 "--text", script, "--write-media", out_path])
+            return ffprobe_duration(out_path)
+        except Exception as e:  # noqa: BLE001
+            # last line only: the full error echoes the script into public logs
+            err = str(e).strip().splitlines()[-1][:200]
+            if wait is None:
+                raise RuntimeError(
+                    f"edge-tts failed after {len(waits) + 1} tries: {err}") from None
+            log(f"  narration failed: {err}; retrying in {wait}s...")
+            time.sleep(wait)
 
 
-def fetch_image(prompt, out_path, seed, tries=4):
+def fetch_image(prompt, out_path, seed, tries=6):
+    """Pollinations' keyless tier allows 1 request per 45 s per IP.
+
+    Failed requests (500/503) use up the window too. Inside the window it
+    answers 402 with a Retry-After header, and asking again does not extend it.
+    """
     enc = urllib.parse.quote(prompt + STYLE)
     last = None
     for attempt in range(1, tries + 1):
@@ -381,8 +397,15 @@ def fetch_image(prompt, out_path, seed, tries=4):
             return
         except Exception as e:  # noqa: BLE001
             last = e
-            log(f"  image attempt {attempt} failed: {e}; retrying...")
-            time.sleep(5 * attempt)
+            if attempt == tries:
+                break
+            wait = 46
+            if getattr(e, "code", None) == 402:
+                after = e.headers.get("Retry-After") or ""
+                if after.isdigit():
+                    wait = min(int(after) + 1, 60)
+            log(f"  image attempt {attempt} failed: {e}; retrying in {wait}s...")
+            time.sleep(wait)
     raise RuntimeError(f"Pollinations failed after {tries} tries: {last}")
 
 
@@ -717,13 +740,13 @@ def upload(video_path, topic, privacy, publish_at=None):
     return url or "(uploaded; url not parsed)"
 
 
-def append_history(topic_id, url, privacy):
+def append_history(topic_id, url, privacy, day):
     new = not os.path.exists(HISTORY_CSV)
     with open(HISTORY_CSV, "a", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         if new:
             w.writerow(["date", "topic_id", "privacy"])
-        w.writerow([dt.datetime.now(TZ).date().isoformat(), topic_id, privacy])
+        w.writerow([day, topic_id, privacy])
 
 
 def slots_filled_today():
@@ -761,6 +784,8 @@ def slot_publish_time(idx):
 # --------------------------------------------------------------------------- #
 def produce_one(topics, state, args, publish_at):
     """Build and upload a single video. publish_at (RFC3339 UTC) => scheduled."""
+    # fixed at the start: a build that crosses midnight still fills today's slot
+    day = dt.datetime.now(TZ).date().isoformat()
     avoid = state.setdefault("subjects", [])
     seed_avoid = [t.get("subject", t["id"]) for t in topics]
 
@@ -876,7 +901,7 @@ def produce_one(topics, state, args, publish_at):
     if subject.lower() not in {s.lower() for s in state.setdefault("subjects", [])}:
         state["subjects"].append(subject)  # avoid future repeats (both sources)
     save_json(STATE_FILE, state)
-    append_history(topic["id"], url, logged_privacy)
+    append_history(topic["id"], url, logged_privacy, day)
 
     # 6) the video is safely on YouTube -> delete this run's local files
     shutil.rmtree(run_dir, ignore_errors=True)
@@ -929,8 +954,9 @@ def main():
         try:
             produce_one(topics, state, args, publish_at=publish_at)
         except Exception as e:  # noqa: BLE001
-            log(f"slot {idx + 1} failed ({e}); a later catch-up run will retry.")
-            break  # stop; next cron run picks up remaining slots
+            # stop (next cron run picks up the rest) and exit 1 so the run shows red
+            raise RuntimeError(f"slot {idx + 1} failed ({e}); {total - idx} slot(s) "
+                               "unfilled, a later catch-up run will retry.") from e
 
 
 if __name__ == "__main__":
