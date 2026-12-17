@@ -23,7 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 QUIZ_FILE = os.path.join(HERE, "quizzes.json")
 SERIES = "Guess the Nightmare"
 W, H, FPS = mv.W, mv.H, mv.FPS
-CLOSE_ZOOM = 2.6       # how far the guess shot is cropped into the photo
+CLOSE_ZOOM = 2.2       # how far the guess shot is cropped into the photo
 COUNTDOWN = 1.5        # 3-2-1, 0.5 s each
 REVEAL_HOLD = 0.4      # extra time on the answer after the name is said
 QUIZ_RATE = "+12%"      # quizzes are punchier than the fact videos
@@ -250,8 +250,16 @@ def build_quiz(quiz, number, run_dir):
 
     # 2) narration, one line per beat so the picture can follow it exactly
     def say(text, name):
-        p = os.path.join(run_dir, f"{name}.mp3")
-        return p, mv.make_narration(text, p, rate=QUIZ_RATE)
+        raw = os.path.join(run_dir, f"{name}_raw.mp3")
+        mv.make_narration(text, raw, rate=QUIZ_RATE)
+        # edge-tts pads every line with silence; on 12 short lines that adds
+        # up to several dead seconds, so trim both ends
+        p = os.path.join(run_dir, f"{name}.m4a")
+        trim = "silenceremove=start_periods=1:start_threshold=-45dB"
+        mv.run(["ffmpeg", "-y", "-i", raw, "-af",
+                f"{trim},areverse,{trim},areverse,apad=pad_dur=0.05",
+                "-c:a", "aac", "-b:a", "160k", p])
+        return p, mv.ffprobe_duration(p)
 
     log("Generating quiz narration...")
     intro_txt = f"{quiz['theme'].capitalize()}. Name all five from one close-up."
