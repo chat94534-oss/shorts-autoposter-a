@@ -13,6 +13,7 @@ Re-run youtube_authorize.py if the token has expired (7-day limit while the
 OAuth app is in Testing mode).
 """
 import argparse
+import re
 import os
 import sys
 
@@ -63,7 +64,9 @@ def upload(args):
         "snippet": {
             # YouTube rejects "<" and ">" (invalidTitle/invalidDescription);
             # photographer credits like "Lusynda <3" stalled the queue.
-            "title": args.title.replace("<", "").replace(">", ""),
+            # Titles go up without #shorts (YouTube files vertical videos under Shorts itself).
+            "title": re.sub(r"\s{2,}", " ", re.sub(r"\s*#shorts\b", "", args.title, flags=re.I)
+                            ).strip().replace("<", "").replace(">", ""),
             "description": args.description.replace("<", "").replace(">", ""),
             "tags": [t.strip() for t in args.tags.split(",") if t.strip()],
             "categoryId": args.category,

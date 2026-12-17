@@ -33,7 +33,15 @@ jobs:
         with:
           python-version: "3.12"
       - name: install ffmpeg + fonts
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-liberation
+        run: |
+          # A third-party mirror on the runner (e.g. packages.microsoft.com) sometimes returns 403.
+          # We only need Ubuntu packages, so ignore update errors and retry the install.
+          for i in 1 2 3; do
+            sudo apt-get update -qq || echo "apt-get update had errors (attempt $i); continuing"
+            sudo apt-get install -y -qq ffmpeg fonts-liberation && break
+            sleep 20
+          done
+          command -v ffmpeg
       - name: install python deps
         run: pip install -q -r requirements.txt
       - name: write secrets
