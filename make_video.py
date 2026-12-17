@@ -356,12 +356,12 @@ def find_topic(topics, topic_id):
 # --------------------------------------------------------------------------- #
 # generation steps
 # --------------------------------------------------------------------------- #
-def make_narration(script, out_path, waits=(15, 30, 60, 120, 240)):
+def make_narration(script, out_path, waits=(15, 30, 60, 120, 240), rate=VOICE_RATE):
     """edge-tts with backoff: the service often drops the connection mid-request."""
     for wait in (*waits, None):
         try:
             run([sys.executable, "-m", "edge_tts", "--voice", VOICE,
-                 f"--rate={VOICE_RATE}", f"--pitch={VOICE_PITCH}",
+                 f"--rate={rate}", f"--pitch={VOICE_PITCH}",
                  "--text", script, "--write-media", out_path])
             return ffprobe_duration(out_path)
         except Exception as e:  # noqa: BLE001

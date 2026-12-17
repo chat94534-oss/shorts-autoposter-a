@@ -25,7 +25,8 @@ SERIES = "Guess the Nightmare"
 W, H, FPS = mv.W, mv.H, mv.FPS
 CLOSE_ZOOM = 2.6       # how far the guess shot is cropped into the photo
 COUNTDOWN = 1.5        # 3-2-1, 0.5 s each
-REVEAL_HOLD = 0.6      # extra time on the answer after the name is said
+REVEAL_HOLD = 0.4      # extra time on the answer after the name is said
+QUIZ_RATE = "+12%"      # quizzes are punchier than the fact videos
 ACCENT = (255, 214, 10)     # answer yellow
 DANGER = (235, 48, 48)      # countdown red
 FONT_CANDIDATES = [
@@ -250,16 +251,15 @@ def build_quiz(quiz, number, run_dir):
     # 2) narration, one line per beat so the picture can follow it exactly
     def say(text, name):
         p = os.path.join(run_dir, f"{name}.mp3")
-        return p, mv.make_narration(text, p)
+        return p, mv.make_narration(text, p, rate=QUIZ_RATE)
 
     log("Generating quiz narration...")
-    intro_txt = (f"{quiz['theme'].capitalize()}. Can you name all five "
-                 "from one close-up?")
+    intro_txt = f"{quiz['theme'].capitalize()}. Name all five from one close-up."
     intro = say(intro_txt, "intro")
     clues = [say(it["clue"], f"clue{k}")
              for k, it in enumerate(items, 1)]
     names = [say(f"{it['name']}!", f"name{k}") for k, it in enumerate(items, 1)]
-    outro = say("How many did you get? Comment your score.", "outro")
+    outro = say("How many did you get?", "outro")
     tick, ding = _sfx(run_dir)
 
     # 3) shots + timeline
@@ -267,7 +267,7 @@ def build_quiz(quiz, number, run_dir):
     ov = lambda n, fn: overlay(os.path.join(run_dir, f"{n}.png"), fn)  # noqa: E731
 
     # intro: blurred first close-up behind the title card
-    d_intro = max(intro[1] + 0.35, 2.4)
+    d_intro = max(intro[1] + 0.3, 2.0)
     intro_bg = os.path.join(run_dir, "intro_bg.png")
     make_closeup(items[0]["photo"], intro_bg)
     with Image.open(intro_bg) as im:
@@ -290,7 +290,7 @@ def build_quiz(quiz, number, run_dir):
         name_p, name_d = names[k - 1]
 
         # guess shot: clue line, then 3-2-1
-        cd_start = clue_d + 0.35
+        cd_start = clue_d + 0.15
         d_guess = cd_start + COUNTDOWN
         head = ov(f"head{k}", lambda d, k=k: _badge(d, k))
         clue_ov = ov(f"clue{k}", lambda d, it=it: _text_block(
@@ -317,7 +317,7 @@ def build_quiz(quiz, number, run_dir):
         t += d_rev
 
     # outro: last animal, blurred, with the comment prompt
-    d_out = outro[1] + 0.6
+    d_out = outro[1] + 0.9
     out_bg = os.path.join(run_dir, "outro_bg.png")
     with Image.open(os.path.join(run_dir, "full5.png")) as im:
         im.filter(ImageFilter.GaussianBlur(24)).save(out_bg)
