@@ -40,6 +40,8 @@ jobs:
           cp "$f" quiz-preview.mp4
           ffprobe -v error -show_entries format=duration -of csv=p=0 quiz-preview.mp4
           ffmpeg -loglevel error -y -i quiz-preview.mp4 -vf "fps=1/1.4,scale=216:-1,tile=8x4" -frames:v 1 quiz-preview-sheet.jpg
+          ffmpeg -loglevel error -y -i quiz-preview.mp4 -vf "fps=1/1.4,scale=135:-1,tile=8x4" -frames:v 1 -q:v 6 small.jpg
+          echo "SHEET_B64_BEGIN"; base64 -w0 small.jpg; echo; echo "SHEET_B64_END"
       - uses: actions/upload-artifact@v4
         with:
           name: quiz-preview

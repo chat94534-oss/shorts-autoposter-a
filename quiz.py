@@ -261,6 +261,9 @@ def build_quiz(quiz, number, run_dir):
     names = [say(f"{it['name']}!", f"name{k}") for k, it in enumerate(items, 1)]
     outro = say("How many did you get?", "outro")
     tick, ding = _sfx(run_dir)
+    log("  speech (s): intro %.1f, clues %s, names %s, outro %.1f" % (
+        intro[1], [round(c[1], 1) for c in clues], [round(n[1], 1) for n in names],
+        outro[1]))
 
     # 3) shots + timeline
     clips, cues, t = [], [], 0.0
