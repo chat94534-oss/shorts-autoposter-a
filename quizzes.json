@@ -1,0 +1,660 @@
+[
+  {
+    "id": "quiz-creepy-crawlies",
+    "theme": "CREEPY CRAWLIES",
+    "headline": "Guess these 5 creepy crawlies from one close-up",
+    "tags": [
+      "animal quiz",
+      "guess the animal",
+      "quiz",
+      "animals",
+      "nature",
+      "wildlife",
+      "creepy animals",
+      "shorts"
+    ],
+    "items": [
+      {
+        "name": "Tarantula",
+        "photo_query": "Theraphosidae",
+        "clue": "Eight hairy legs, and it flicks itchy hairs at you."
+      },
+      {
+        "name": "Scorpion",
+        "photo_query": "Scorpiones",
+        "clue": "It glows under ultraviolet light."
+      },
+      {
+        "name": "Praying mantis",
+        "photo_query": "Mantis religiosa",
+        "clue": "The female sometimes eats the male's head."
+      },
+      {
+        "name": "Centipede",
+        "photo_query": "Scolopendra",
+        "clue": "Its venom claws used to be legs."
+      },
+      {
+        "name": "Cockroach",
+        "photo_query": "Periplaneta americana",
+        "clue": "It can live for a week without its head."
+      },
+      {
+        "name": "Tick",
+        "photo_query": "Ixodes",
+        "clue": "It drinks blood for days, and you never feel it."
+      }
+    ]
+  },
+  {
+    "id": "quiz-cold-blooded",
+    "theme": "COLD-BLOODED KILLERS",
+    "headline": "Guess these 5 cold-blooded killers from one close-up",
+    "tags": [
+      "animal quiz",
+      "guess the animal",
+      "quiz",
+      "animals",
+      "nature",
+      "wildlife",
+      "creepy animals",
+      "shorts"
+    ],
+    "items": [
+      {
+        "name": "Komodo dragon",
+        "photo_query": "Varanus komodoensis",
+        "clue": "The biggest lizard alive, with venom in its bite."
+      },
+      {
+        "name": "King cobra",
+        "photo_query": "Ophiophagus hannah",
+        "clue": "The longest venomous snake, and it eats other snakes."
+      },
+      {
+        "name": "Saltwater crocodile",
+        "photo_query": "Crocodylus porosus",
+        "clue": "The strongest bite ever measured."
+      },
+      {
+        "name": "Gila monster",
+        "photo_query": "Heloderma suspectum",
+        "clue": "It chews its venom into you."
+      },
+      {
+        "name": "Chameleon",
+        "photo_query": "Chamaeleonidae",
+        "clue": "Its tongue fires faster than you can blink."
+      },
+      {
+        "name": "Black mamba",
+        "photo_query": "Dendroaspis polylepis",
+        "clue": "One of the fastest snakes on Earth."
+      }
+    ]
+  },
+  {
+    "id": "quiz-ocean",
+    "theme": "OCEAN NIGHTMARES",
+    "headline": "Guess these 5 ocean nightmares from one close-up",
+    "tags": [
+      "animal quiz",
+      "guess the animal",
+      "quiz",
+      "animals",
+      "nature",
+      "wildlife",
+      "creepy animals",
+      "shorts"
+    ],
+    "items": [
+      {
+        "name": "Octopus",
+        "photo_query": "Octopus vulgaris",
+        "clue": "Three hearts, blue blood, and no bones."
+      },
+      {
+        "name": "Lionfish",
+        "photo_query": "Pterois volitans",
+        "clue": "Venomous spines, and it's invading the Atlantic."
+      },
+      {
+        "name": "Moray eel",
+        "photo_query": "Gymnothorax",
+        "clue": "A second set of jaws hides in its throat."
+      },
+      {
+        "name": "Stonefish",
+        "photo_query": "Synanceia verrucosa",
+        "clue": "The most venomous fish, disguised as a rock."
+      },
+      {
+        "name": "Wolf eel",
+        "photo_query": "Anarrhichthys ocellatus",
+        "clue": "Not really an eel, and it crunches crabs whole."
+      },
+      {
+        "name": "Blue-ringed octopus",
+        "photo_query": "Hapalochlaena",
+        "clue": "It fits in your hand, and its bite can kill."
+      }
+    ]
+  },
+  {
+    "id": "quiz-night",
+    "theme": "CREATURES OF THE NIGHT",
+    "headline": "Guess these 5 creatures of the night from one close-up",
+    "tags": [
+      "animal quiz",
+      "guess the animal",
+      "quiz",
+      "animals",
+      "nature",
+      "wildlife",
+      "creepy animals",
+      "shorts"
+    ],
+    "items": [
+      {
+        "name": "Barn owl",
+        "photo_query": "Tyto alba",
+        "clue": "It catches prey in total darkness, by sound alone."
+      },
+      {
+        "name": "Vampire bat",
+        "photo_query": "Desmodus rotundus",
+        "clue": "It drinks blood, and it can run on the ground."
+      },
+      {
+        "name": "Spotted hyena",
+        "photo_query": "Crocuta crocuta",
+        "clue": "It crushes bones and digests them too."
+      },
+      {
+        "name": "Aye-aye",
+        "photo_query": "Daubentonia madagascariensis",
+        "clue": "It taps on trees with one long, bony finger."
+      },
+      {
+        "name": "Opossum",
+        "photo_query": "Didelphis virginiana",
+        "clue": "It plays dead, and even smells dead."
+      },
+      {
+        "name": "Tarsier",
+        "photo_query": "Carlito syrichta",
+        "clue": "Each eye is as big as its brain."
+      }
+    ]
+  },
+  {
+    "id": "quiz-birds",
+    "theme": "NIGHTMARE BIRDS",
+    "headline": "Guess these 5 nightmare birds from one close-up",
+    "tags": [
+      "animal quiz",
+      "guess the animal",
+      "quiz",
+      "animals",
+      "nature",
+      "wildlife",
+      "creepy animals",
+      "shorts"
+    ],
+    "items": [
+      {
+        "name": "Vulture",
+        "photo_query": "Gyps fulvus",
+        "clue": "Its stomach acid destroys rotting meat germs."
+      },
+      {
+        "name": "Cassowary",
+        "photo_query": "Casuarius casuarius",
+        "clue": "A dagger-like claw on each foot."
+      },
+      {
+        "name": "Shoebill",
+        "photo_query": "Balaeniceps rex",
+        "clue": "It stands frozen for ages, then strikes."
+      },
+      {
+        "name": "Marabou stork",
+        "photo_query": "Leptoptilos crumenifer",
+        "clue": "It poops on its own legs to cool down."
+      },
+      {
+        "name": "Potoo",
+        "photo_query": "Nyctibius griseus",
+        "clue": "By day, it pretends to be a broken branch."
+      },
+      {
+        "name": "Great horned owl",
+        "photo_query": "Bubo virginianus",
+        "clue": "One of the few hunters that eats skunks."
+      }
+    ]
+  },
+  {
+    "id": "quiz-insects",
+    "theme": "TINY TERRORS",
+    "headline": "Guess these 5 tiny terrors from one close-up",
+    "tags": [
+      "animal quiz",
+      "guess the animal",
+      "quiz",
+      "animals",
+      "nature",
+      "wildlife",
+      "creepy animals",
+      "shorts"
+    ],
+    "items": [
+      {
+        "name": "Housefly",
+        "photo_query": "Musca domestica",
+        "clue": "It tastes your food with its feet."
+      },
+      {
+        "name": "Dragonfly",
+        "photo_query": "Anax junius",
+        "clue": "It catches almost every insect it chases."
+      },
+      {
+        "name": "Jumping spider",
+        "photo_query": "Phidippus audax",
+        "clue": "Eight eyes, and it pounces like a cat."
+      },
+      {
+        "name": "European hornet",
+        "photo_query": "Vespa crabro",
+        "clue": "Europe's biggest wasp, and it even hunts at night."
+      },
+      {
+        "name": "Mosquito",
+        "photo_query": "Culicidae",
+        "clue": "The deadliest animal on Earth."
+      },
+      {
+        "name": "Horsefly",
+        "photo_query": "Tabanus",
+        "clue": "It slices skin open instead of piercing it."
+      }
+    ]
+  },
+  {
+    "id": "quiz-venom",
+    "theme": "VENOMOUS CREATURES",
+    "headline": "Guess these 5 venomous creatures from one close-up",
+    "tags": [
+      "animal quiz",
+      "guess the animal",
+      "quiz",
+      "animals",
+      "nature",
+      "wildlife",
+      "creepy animals",
+      "shorts"
+    ],
+    "items": [
+      {
+        "name": "Black widow",
+        "photo_query": "Latrodectus mactans",
+        "clue": "A red hourglass on its belly."
+      },
+      {
+        "name": "Poison dart frog",
+        "photo_query": "Dendrobates tinctorius",
+        "clue": "Its bright colors warn: don't eat me."
+      },
+      {
+        "name": "Brown recluse",
+        "photo_query": "Loxosceles reclusa",
+        "clue": "A violin on its back, and venom that rots skin."
+      },
+      {
+        "name": "Cone snail",
+        "photo_query": "Conus",
+        "clue": "A snail that harpoons fish."
+      },
+      {
+        "name": "Platypus",
+        "photo_query": "Ornithorhynchus anatinus",
+        "clue": "A mammal with venom spurs on its back legs."
+      },
+      {
+        "name": "Portuguese man o' war",
+        "photo_query": "Physalia physalis",
+        "clue": "It isn't one animal. It's a colony."
+      }
+    ]
+  },
+  {
+    "id": "quiz-bloodsuckers",
+    "theme": "BLOODSUCKERS",
+    "headline": "Guess these 5 bloodsuckers from one close-up",
+    "tags": [
+      "animal quiz",
+      "guess the animal",
+      "quiz",
+      "animals",
+      "nature",
+      "wildlife",
+      "creepy animals",
+      "shorts"
+    ],
+    "items": [
+      {
+        "name": "Leech",
+        "photo_query": "Hirudo medicinalis",
+        "clue": "Doctors still use it today."
+      },
+      {
+        "name": "Sea lamprey",
+        "photo_query": "Petromyzon marinus",
+        "clue": "A round mouth of teeth that drills into fish."
+      },
+      {
+        "name": "Bed bug",
+        "photo_query": "Cimex lectularius",
+        "clue": "It hides in your mattress and feeds while you sleep."
+      },
+      {
+        "name": "Deer tick",
+        "photo_query": "Ixodes scapularis",
+        "clue": "It feeds for days without you feeling a thing."
+      },
+      {
+        "name": "Kissing bug",
+        "photo_query": "Triatoma",
+        "clue": "It bites sleeping people near the mouth."
+      },
+      {
+        "name": "Vampire finch",
+        "photo_query": "Geospiza septentrionalis",
+        "clue": "A bird that pecks other birds to drink their blood."
+      }
+    ]
+  },
+  {
+    "id": "quiz-swamp",
+    "theme": "SWAMP MONSTERS",
+    "headline": "Guess these 5 swamp monsters from one close-up",
+    "tags": [
+      "animal quiz",
+      "guess the animal",
+      "quiz",
+      "animals",
+      "nature",
+      "wildlife",
+      "creepy animals",
+      "shorts"
+    ],
+    "items": [
+      {
+        "name": "Alligator",
+        "photo_query": "Alligator mississippiensis",
+        "clue": "Its family survived the dinosaurs."
+      },
+      {
+        "name": "Alligator snapping turtle",
+        "photo_query": "Macrochelys temminckii",
+        "clue": "It lures fish with a worm-shaped tongue."
+      },
+      {
+        "name": "Cottonmouth",
+        "photo_query": "Agkistrodon piscivorus",
+        "clue": "It gapes to flash a white mouth as a warning."
+      },
+      {
+        "name": "Snakehead",
+        "photo_query": "Channa argus",
+        "clue": "A fish that breathes air and survives out of water."
+      },
+      {
+        "name": "Electric eel",
+        "photo_query": "Electrophorus",
+        "clue": "It can zap with hundreds of volts."
+      },
+      {
+        "name": "Hellbender",
+        "photo_query": "Cryptobranchus alleganiensis",
+        "clue": "A giant salamander that breathes through its wrinkles."
+      }
+    ]
+  },
+  {
+    "id": "quiz-teeth",
+    "theme": "TERRIFYING TEETH",
+    "headline": "Guess these 5 animals from their terrifying teeth",
+    "tags": [
+      "animal quiz",
+      "guess the animal",
+      "quiz",
+      "animals",
+      "nature",
+      "wildlife",
+      "creepy animals",
+      "shorts"
+    ],
+    "items": [
+      {
+        "name": "Hippo",
+        "photo_query": "Hippopotamus amphibius",
+        "clue": "Tusks up to half a meter long, and a terrible temper."
+      },
+      {
+        "name": "Piranha",
+        "photo_query": "Pygocentrus nattereri",
+        "clue": "Razor teeth that lock together like a zipper."
+      },
+      {
+        "name": "Sheepshead fish",
+        "photo_query": "Archosargus probatocephalus",
+        "clue": "A fish with teeth that look human."
+      },
+      {
+        "name": "Sand tiger shark",
+        "photo_query": "Carcharias taurus",
+        "clue": "Its babies eat each other before they're born."
+      },
+      {
+        "name": "Atlantic wolffish",
+        "photo_query": "Anarhichas lupus",
+        "clue": "Fangs strong enough to crush crab shells."
+      },
+      {
+        "name": "Gray wolf",
+        "photo_query": "Canis lupus",
+        "clue": "Its pack can chase prey for miles."
+      }
+    ]
+  },
+  {
+    "id": "quiz-ugly",
+    "theme": "STRANGE FACES",
+    "headline": "Guess these 5 strange faces from one close-up",
+    "tags": [
+      "animal quiz",
+      "guess the animal",
+      "quiz",
+      "animals",
+      "nature",
+      "wildlife",
+      "creepy animals",
+      "shorts"
+    ],
+    "items": [
+      {
+        "name": "Naked mole-rat",
+        "photo_query": "Heterocephalus glaber",
+        "clue": "It barely feels some kinds of pain and rarely gets cancer."
+      },
+      {
+        "name": "Star-nosed mole",
+        "photo_query": "Condylura cristata",
+        "clue": "Twenty-two fleshy tentacles on its nose."
+      },
+      {
+        "name": "Matamata turtle",
+        "photo_query": "Chelus fimbriata",
+        "clue": "It sucks fish in like a vacuum."
+      },
+      {
+        "name": "Proboscis monkey",
+        "photo_query": "Nasalis larvatus",
+        "clue": "The males have huge, drooping noses."
+      },
+      {
+        "name": "Warthog",
+        "photo_query": "Phacochoerus africanus",
+        "clue": "It kneels to eat and fights with its tusks."
+      },
+      {
+        "name": "Turkey vulture",
+        "photo_query": "Cathartes aura",
+        "clue": "It finds dead animals by smell."
+      }
+    ]
+  },
+  {
+    "id": "quiz-camouflage",
+    "theme": "HIDDEN HUNTERS",
+    "headline": "Guess these 5 hidden hunters from one close-up",
+    "tags": [
+      "animal quiz",
+      "guess the animal",
+      "quiz",
+      "animals",
+      "nature",
+      "wildlife",
+      "creepy animals",
+      "shorts"
+    ],
+    "items": [
+      {
+        "name": "Leaf-tailed gecko",
+        "photo_query": "Uroplatus",
+        "clue": "It looks exactly like a dead leaf."
+      },
+      {
+        "name": "Orchid mantis",
+        "photo_query": "Hymenopus coronatus",
+        "clue": "It looks like a flower, and eats the insects that visit."
+      },
+      {
+        "name": "Frogfish",
+        "photo_query": "Antennariidae",
+        "clue": "It fishes with a lure on its own head."
+      },
+      {
+        "name": "Stick insect",
+        "photo_query": "Phasmatodea",
+        "clue": "It sways like a twig in the wind."
+      },
+      {
+        "name": "Crab spider",
+        "photo_query": "Misumena vatia",
+        "clue": "It changes color to match its flower."
+      },
+      {
+        "name": "Owl butterfly",
+        "photo_query": "Caligo",
+        "clue": "Its wings flash a giant fake eye."
+      }
+    ]
+  },
+  {
+    "id": "quiz-stingers",
+    "theme": "PAINFUL STINGERS",
+    "headline": "Guess these 5 painful stingers from one close-up",
+    "tags": [
+      "animal quiz",
+      "guess the animal",
+      "quiz",
+      "animals",
+      "nature",
+      "wildlife",
+      "creepy animals",
+      "shorts"
+    ],
+    "items": [
+      {
+        "name": "Bullet ant",
+        "photo_query": "Paraponera clavata",
+        "clue": "Its sting can hurt for a whole day."
+      },
+      {
+        "name": "Asian giant hornet",
+        "photo_query": "Vespa mandarinia",
+        "clue": "A few dozen can wipe out a whole beehive."
+      },
+      {
+        "name": "Fire ant",
+        "photo_query": "Solenopsis invicta",
+        "clue": "They link legs to build floating rafts."
+      },
+      {
+        "name": "Assassin bug",
+        "photo_query": "Reduviidae",
+        "clue": "It stabs prey and sucks out the insides."
+      },
+      {
+        "name": "Giant water bug",
+        "photo_query": "Belostomatidae",
+        "clue": "It catches fish, frogs, and even small snakes."
+      },
+      {
+        "name": "Tarantula hawk",
+        "photo_query": "Pepsis",
+        "clue": "It paralyzes tarantulas to feed its young."
+      }
+    ]
+  },
+  {
+    "id": "quiz-mammals",
+    "theme": "DEADLY MAMMALS",
+    "headline": "Guess these 5 deadly mammals from one close-up",
+    "tags": [
+      "animal quiz",
+      "guess the animal",
+      "quiz",
+      "animals",
+      "nature",
+      "wildlife",
+      "creepy animals",
+      "shorts"
+    ],
+    "items": [
+      {
+        "name": "Honey badger",
+        "photo_query": "Mellivora capensis",
+        "clue": "It attacks animals far bigger than itself."
+      },
+      {
+        "name": "Wolverine",
+        "photo_query": "Gulo gulo",
+        "clue": "It can chase bears off their food."
+      },
+      {
+        "name": "Polar bear",
+        "photo_query": "Ursus maritimus",
+        "clue": "Under the white fur, its skin is black."
+      },
+      {
+        "name": "Tasmanian devil",
+        "photo_query": "Sarcophilus harrisii",
+        "clue": "One of the strongest bites for its size."
+      },
+      {
+        "name": "Cape buffalo",
+        "photo_query": "Syncerus caffer",
+        "clue": "Hunters call it the Black Death."
+      },
+      {
+        "name": "Leopard seal",
+        "photo_query": "Hydrurga leptonyx",
+        "clue": "It hunts penguins at the edge of the ice."
+      }
+    ]
+  }
+]
