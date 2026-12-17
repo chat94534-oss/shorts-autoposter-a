@@ -52,6 +52,9 @@ KEEP_RUNS_DAYS = 3  # auto-delete run folders older than this
 # GitHub's flaky cron only has to fire ONCE/day (later runs just catch up).
 TZ = ZoneInfo("America/New_York")
 PUBLISH_SLOTS = [(10, 30), (13, 30), (16, 30), (19, 30)]  # 10:30a,1:30p,4:30p,7:30p
+# Slots (0-based) that post a "Guess the Nightmare" quiz (quiz.py) instead of a
+# fact video, while quizzes.json still has unposted episodes.
+QUIZ_SLOTS = {2}  # 4:30p
 CAPTION_BAND = 300  # px reserved at the bottom for the caption over real photos
 
 VOICE = "en-US-AvaNeural"  # female narrator (warm, natural "Conversation" voice)
@@ -66,6 +69,9 @@ STYLE = (", dramatic close-up wildlife photography, tight framing on the subject
 W, H, FPS = 1080, 1920, 30
 SRC_W, SRC_H = 1440, 2560  # render larger than output so panning stays sharp
 XFADE = 0.25  # short dissolve; long ones ghost when two shots look alike
+# Each video picks one transition and one ambience (fixed per topic id), so the
+# channel doesn't look like the same template every time.
+TRANSITIONS = ["fade", "fadeblack", "dissolve", "smoothup", "circleopen", "slideleft"]
 PRESET = os.environ.get("X264_PRESET", "medium")  # CI sets veryfast to save minutes
 SUB_FONT = "Arial" if os.name == "nt" else "Liberation Sans"
 NUM_IMAGES = 8  # target scenes per video; bank prompts are expanded to reach this
@@ -350,12 +356,12 @@ def find_topic(topics, topic_id):
 # --------------------------------------------------------------------------- #
 # generation steps
 # --------------------------------------------------------------------------- #
-def make_narration(script, out_path, waits=(15, 30, 60, 120, 240)):
+def make_narration(script, out_path, waits=(15, 30, 60, 120, 240), rate=VOICE_RATE):
     """edge-tts with backoff: the service often drops the connection mid-request."""
     for wait in (*waits, None):
         try:
             run([sys.executable, "-m", "edge_tts", "--voice", VOICE,
-                 f"--rate={VOICE_RATE}", f"--pitch={VOICE_PITCH}",
+                 f"--rate={rate}", f"--pitch={VOICE_PITCH}",
                  "--text", script, "--write-media", out_path])
             return ffprobe_duration(out_path)
         except Exception as e:  # noqa: BLE001
@@ -610,20 +616,29 @@ def expand_prompts(base, target=NUM_IMAGES):
     return out
 
 
-def build_audio_bed():
-    """Generate (once, cached) an eerie wind ambience mixed under narration."""
-    if os.path.exists(BED_FILE):
-        return BED_FILE
+BEDS = {  # name -> (noise colour, filter chain); all synthesised, nothing licensed
+    "wind": ("pink", "highpass=f=120,lowpass=f=650,tremolo=f=0.1:d=0.5,volume=2.2"),
+    "deep": ("brown", "highpass=f=40,lowpass=f=220,tremolo=f=0.07:d=0.6,volume=3.0"),
+    "water": ("pink", "bandpass=f=400:width_type=h:w=500,"
+                      "tremolo=f=0.25:d=0.4,volume=2.0"),
+}
+
+
+def build_audio_bed(name="wind"):
+    """Generate (once, cached) an eerie ambience mixed under narration."""
+    path = BED_FILE if name == "wind" else os.path.join(ASSETS_DIR, f"bed_{name}.m4a")
+    if os.path.exists(path):
+        return path
     os.makedirs(ASSETS_DIR, exist_ok=True)
-    log("Generating cached audio bed (one-time)...")
+    log(f"Generating cached audio bed '{name}' (one-time)...")
+    color, chain = BEDS[name]
     run(["ffmpeg", "-y", "-f", "lavfi",
-         "-i", "anoisesrc=color=pink:sample_rate=44100:duration=20",
-         "-af", "highpass=f=120,lowpass=f=650,tremolo=f=0.1:d=0.5,volume=2.2",
-         "-c:a", "aac", "-b:a", "128k", BED_FILE])
-    return BED_FILE
+         "-i", f"anoisesrc=color={color}:sample_rate=44100:duration=20",
+         "-af", chain, "-c:a", "aac", "-b:a", "128k", path])
+    return path
 
 
-def _build_xfade_visuals(run_dir, n, per):
+def _build_xfade_visuals(run_dir, n, per, transition="fade"):
     """Cross-dissolve the clips into visuals.mp4."""
     inputs = []
     for i in range(1, n + 1):
@@ -632,7 +647,7 @@ def _build_xfade_visuals(run_dir, n, per):
     for k in range(1, n):
         off = k * (per - XFADE)
         out = f"[x{k}]"
-        steps.append(f"{prev}[{k}:v]xfade=transition=fade:"
+        steps.append(f"{prev}[{k}:v]xfade=transition={transition}:"
                      f"duration={XFADE}:offset={off:.3f}{out}")
         prev = out
     fc = ";".join(steps)
@@ -682,10 +697,11 @@ def _assemble_simple(run_dir, n, audio_dur):
          "-movflags", "+faststart", "out.mp4"], cwd=run_dir)
 
 
-def assemble(run_dir, n_images, audio_dur, atmos, bed):
+def assemble(run_dir, n_images, audio_dur, atmos, bed, transition="fade"):
     """Enhanced build (xfade + animated overlays); falls back to simple on error."""
     try:
-        _build_xfade_visuals(run_dir, n_images, _per(audio_dur, n_images))
+        _build_xfade_visuals(run_dir, n_images, _per(audio_dur, n_images),
+                             transition)
         _finish(run_dir, audio_dur, atmos, bed)
     except Exception as e:  # noqa: BLE001
         log(f"  enhanced assemble failed ({e}); falling back to simple build.")
@@ -875,8 +891,9 @@ def produce_one(topics, state, args, publish_at):
     log("Writing captions and assembling video...")
     write_srt(topic["captions"], audio_dur, os.path.join(run_dir, "captions.srt"))
     atmos = build_atmosphere()
-    bed = build_audio_bed()
-    video = assemble(run_dir, n, audio_dur, atmos, bed)
+    look = random.Random(topic["id"])
+    bed = build_audio_bed(look.choice(sorted(BEDS)))
+    video = assemble(run_dir, n, audio_dur, atmos, bed, look.choice(TRANSITIONS))
     log(f"Video ready: {video}")
 
     # 4) upload (scheduled if publish_at given, else per --privacy)
@@ -908,6 +925,16 @@ def produce_one(topics, state, args, publish_at):
     log("Done. Bank + history updated; run files deleted.")
 
 
+def _quiz_ready(state):
+    """True when a quiz can be made; any problem falls back to a normal video."""
+    try:
+        import quiz
+        return quiz.has_quiz(state)
+    except Exception as e:  # noqa: BLE001
+        log(f"  quiz unavailable ({e}); making a normal video.")
+        return False
+
+
 # --------------------------------------------------------------------------- #
 # main
 # --------------------------------------------------------------------------- #
@@ -923,6 +950,9 @@ def main():
     ap.add_argument("--fill-day", action="store_true",
                     help="build every remaining daily slot in one run and hand "
                          "them to YouTube's scheduler (past slots publish now).")
+    ap.add_argument("--quiz", nargs="?", const="next", metavar="QUIZ_ID",
+                    help="make a Guess the Nightmare quiz instead (next unposted, "
+                         "or the given id); pair with --no-upload to preview")
     args = ap.parse_args()
 
     os.makedirs(RUNS_DIR, exist_ok=True)
@@ -930,6 +960,13 @@ def main():
     if not acquire_lock():
         return
     cleanup_runs()
+
+    if args.quiz:
+        import quiz
+        state = load_json(STATE_FILE, {"used": []})
+        quiz.produce_quiz(state, args, None,
+                          None if args.quiz == "next" else args.quiz)
+        return
 
     if not args.fill_day:
         topics = load_json(TOPICS_FILE, [])
@@ -952,6 +989,14 @@ def main():
         topics = load_json(TOPICS_FILE, [])
         state = load_json(STATE_FILE, {"used": []})
         try:
+            if idx in QUIZ_SLOTS and _quiz_ready(state):
+                try:
+                    import quiz
+                    quiz.produce_quiz(state, args, publish_at)
+                    continue
+                except Exception as e:  # noqa: BLE001
+                    # a quiz problem must never cost the slot
+                    log(f"  quiz failed ({e}); making a normal video instead.")
             produce_one(topics, state, args, publish_at=publish_at)
         except Exception as e:  # noqa: BLE001
             # stop (next cron run picks up the rest) and exit 1 so the run shows red

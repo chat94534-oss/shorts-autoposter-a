@@ -1,0 +1,51 @@
+name: quiz-preview
+# Renders one "Guess the Nightmare" quiz WITHOUT uploading it and attaches the
+# mp4 to the run (Summary -> Artifacts), so a new quiz can be checked first.
+on:
+  workflow_dispatch:
+    inputs:
+      quiz_id:
+        description: "quiz id from quizzes.json (blank = next unposted)"
+        default: ""
+  push:
+    branches: ["claude/**"]
+    paths: ["quiz.py", "quizzes.json", ".github/workflows/quiz-preview.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: install ffmpeg + fonts
+        run: |
+          for i in 1 2 3; do sudo apt-get update -qq && break || sleep 15; done
+          sudo apt-get install -y -qq ffmpeg fonts-liberation
+      - run: pip install -q -r requirements.txt
+      - name: render quiz (no upload)
+        env:
+          X264_PRESET: ultrafast
+          PYTHONIOENCODING: utf-8
+          REDACT_LOGS: "1"
+        run: python make_video.py --no-upload --quiz ${{ github.event.inputs.quiz_id || '' }}
+      - name: contact sheet
+        run: |
+          f=$(ls runs/*/out.mp4 | head -1)
+          cp "$f" quiz-preview.mp4
+          ffprobe -v error -show_entries format=duration -of csv=p=0 quiz-preview.mp4
+          ffmpeg -loglevel error -y -i quiz-preview.mp4 -vf "fps=1/1.4,scale=216:-1,tile=8x4" -frames:v 1 quiz-preview-sheet.jpg
+          ffmpeg -loglevel error -y -i quiz-preview.mp4 -vf "fps=1/1.4,scale=135:-1,tile=8x4" -frames:v 1 -q:v 6 small.jpg
+          echo "SHEET_B64_BEGIN"; base64 -w0 small.jpg; echo; echo "SHEET_B64_END"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quiz-preview
+          path: |
+            quiz-preview.mp4
+            quiz-preview-sheet.jpg
+          retention-days: 7
