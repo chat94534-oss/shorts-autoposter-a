@@ -618,7 +618,7 @@ def expand_prompts(base, target=NUM_IMAGES):
 
 BEDS = {  # name -> (noise colour, filter chain); all synthesised, nothing licensed
     "wind": ("pink", "highpass=f=120,lowpass=f=650,tremolo=f=0.1:d=0.5,volume=2.2"),
-    "deep": ("brown", "highpass=f=40,lowpass=f=220,tremolo=f=0.07:d=0.6,volume=3.0"),
+    "deep": ("brown", "highpass=f=40,lowpass=f=220,tremolo=f=0.1:d=0.6,volume=3.0"),
     "water": ("pink", "bandpass=f=400:width_type=h:w=500,"
                       "tremolo=f=0.25:d=0.4,volume=2.0"),
 }
