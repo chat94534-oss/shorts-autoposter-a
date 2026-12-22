@@ -29,6 +29,10 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The newest records, not the commit from when this run was queued: a run
+          # that waited behind another one would see an old bank and post repeats.
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -57,20 +61,13 @@ jobs:
           PYTHONIOENCODING: utf-8
           REDACT_LOGS: "1"
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          # ledger.py pushes each topic as used before its upload starts
+          CLAIM_PUSH: "1"
         run: |
+          git config user.name "autopost"
+          git config user.email "actions@users.noreply.github.com"
           if [ "${{ github.event.inputs.fill_day }}" = "false" ]; then
             python make_video.py --privacy "${{ github.event.inputs.privacy || 'public' }}"
           else
             python make_video.py --fill-day
-          fi
-      - name: persist bank/state
-        if: always()
-        run: |
-          git config user.name "autopost"
-          git config user.email "actions@users.noreply.github.com"
-          git add topics.json state.json logs/history.csv 2>/dev/null || true
-          if ! git diff --cached --quiet; then
-            git commit -m "state: $(date -u +%Y-%m-%d\ %H:%M) UTC [skip ci]"
-            git pull --rebase
-            git push
           fi

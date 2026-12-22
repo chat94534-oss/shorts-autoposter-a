@@ -83,7 +83,7 @@ def upload(args):
     print(f"Uploading {args.video} ...")
     response = None
     while response is None:
-        status, response = request.next_chunk()
+        status, response = request.next_chunk(num_retries=3)
         if status:
             print(f"  {int(status.progress() * 100)}%")
 

@@ -7,7 +7,7 @@ Photos are real, species-accurate iNaturalist photos (CC licences only), so
 the answer on screen is the actual animal.
 
 Episodes live in quizzes.json and are never deleted: finished ones are recorded
-in state.json ("quizzes_done"), which the workflow already commits.
+in state.json ("quizzes_done") by ledger.py before the upload starts.
 
 Called from make_video.py (--fill-day uses QUIZ_SLOTS; --quiz forces one).
 """
@@ -17,6 +17,7 @@ import shutil
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
+import ledger
 import make_video as mv
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -54,9 +55,9 @@ def next_quiz(state, quiz_id=None):
             if q["id"] == quiz_id:
                 return q
         raise SystemExit(f"No quiz with id '{quiz_id}'")
-    done = set(state.get("quizzes_done", []))
+    done = ledger.posted_ids() | set(state.get("quizzes_done", []))
     for q in quizzes:
-        if q["id"] not in done:
+        if q["id"].lower() not in done:
             return q
     return None
 
@@ -84,7 +85,7 @@ def fetch_quiz_photo(query, out_path, min_side=700):
                 mv.download_photo(url.replace("/large.", f"/{size}."), out_path)
                 with Image.open(out_path) as im:
                     if min(im.size) >= min_side:
-                        return who
+                        return who, mv.photo_key(url)
             except Exception as e:  # noqa: BLE001
                 log(f"    photo {size} failed ({e})")
     return None
@@ -230,21 +231,22 @@ def mix_audio(run_dir, cues, total, out):
 # build
 # --------------------------------------------------------------------------- #
 def build_quiz(quiz, number, run_dir):
-    """Render the quiz to run_dir/out.mp4. Returns (path, photo credits)."""
+    """Render the quiz to run_dir/out.mp4. Returns (path, credits, photo ids)."""
     # 1) five animals with usable photos (the sixth item is a spare)
-    items, credits = [], []
+    items, credits, used_photos = [], [], []
     for it in quiz["items"]:
         if len(items) == 5:
             break
         k = len(items) + 1
         photo = os.path.join(run_dir, f"photo{k}.jpg")
         log(f"Quiz photo {k}/5: searching iNaturalist...")
-        who = fetch_quiz_photo(it["photo_query"], photo)
-        if not who:
+        found = fetch_quiz_photo(it["photo_query"], photo)
+        if not found:
             log("  no usable photo; trying the spare animal.")
             continue
         items.append(dict(it, photo=photo))
-        credits.append(who)
+        credits.append(found[0])
+        used_photos.append(found[1])
     if len(items) < 5:
         raise RuntimeError(f"only {len(items)} of 5 quiz photos found")
 
@@ -353,7 +355,7 @@ def build_quiz(quiz, number, run_dir):
             "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", mv.PRESET,
             "-crf", "20", "-c:a", "copy", "-t", f"{t:.3f}",
             "-movflags", "+faststart", "out.mp4"], cwd=run_dir)
-    return os.path.join(run_dir, "out.mp4"), credits
+    return os.path.join(run_dir, "out.mp4"), credits, used_photos
 
 
 def quiz_topic(quiz, number, credits):
@@ -370,7 +372,7 @@ def quiz_topic(quiz, number, credits):
 
 def produce_quiz(state, args, publish_at, quiz_id=None):
     """Build and (unless --no-upload) upload one quiz. Mirrors produce_one()."""
-    day = dt.datetime.now(mv.TZ).date().isoformat()
+    day = mv.now().date().isoformat()
     quiz = next_quiz(state, quiz_id)
     if quiz is None:
         raise RuntimeError("quiz bank is used up")
@@ -380,23 +382,13 @@ def produce_quiz(state, args, publish_at, quiz_id=None):
     run_dir = os.path.join(mv.RUNS_DIR, f"{stamp}-{quiz['id']}")
     os.makedirs(run_dir, exist_ok=True)
 
-    video, credits = build_quiz(quiz, number, run_dir)
+    video, credits, used_photos = build_quiz(quiz, number, run_dir)
     topic = quiz_topic(quiz, number, credits)
     log(f"Quiz video ready: {video}")
     if args.no_upload:
         log(f"--no-upload set; skipping upload. Files kept in {run_dir}")
         return video
-    if publish_at:
-        log(f"Uploading quiz (scheduled for {publish_at})...")
-        url = mv.upload(video, topic, "private", publish_at=publish_at)
-        privacy = "scheduled"
-    else:
-        url = mv.upload(video, topic, args.privacy)
-        privacy = args.privacy
-    log(f"UPLOADED: {mv.safe(url)}")
-    state.setdefault("quizzes_done", []).append(quiz["id"])
-    mv.save_json(mv.STATE_FILE, state)
-    mv.append_history(quiz["id"], url, privacy, day)
+    mv.claim_and_upload(video, topic, args, publish_at, day, used_photos, quiz=True)
     shutil.rmtree(run_dir, ignore_errors=True)
     log("Done. Quiz recorded; run files deleted.")
     return video

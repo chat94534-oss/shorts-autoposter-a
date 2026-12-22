@@ -16,3 +16,11 @@ OAuth client into place and run `youtube_authorize.py` once to mint a token.
     python make_video.py --fill-day      # build and schedule the day
 
 Logs are redacted in CI (`REDACT_LOGS=1`) because Actions logs are public.
+
+## Nothing posts twice
+`ledger.py` records a topic or quiz as used, and pushes that to the live branch,
+before its upload starts. If the push fails nothing is uploaded. `posted.json` keeps
+the text of every posted topic, so new ones can be compared with it.
+
+    python check_bank.py                   # run before committing a refill
+    python -m unittest discover -s tests   # proves the rule above
