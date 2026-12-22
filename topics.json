@@ -1,36 +1,5 @@
 [
   {
-    "id": "dodo-extinction",
-    "photo_query": "dodo",
-    "title": "The dodo was wiped out in under a century #shorts",
-    "description": "Dodos were first described by Dutch sailors in 1598 and the last confirmed sighting was in 1662. #shorts #nature #facts #didyouknow",
-    "tags": [
-      "dodo",
-      "extinction",
-      "mauritius",
-      "bird",
-      "nature",
-      "facts",
-      "didyouknow",
-      "shorts"
-    ],
-    "script": "The dodo went from discovered to extinct in about sixty years. Dutch sailors reached Mauritius in 1598 and found a fat, flightless bird with no fear of humans. Sailors clubbed them for food. But the real killers came off the ships with them: rats, pigs and monkeys that ate the eggs from every ground nest. The last confirmed sighting was in 1662. Nobody noticed it was gone.",
-    "captions": [
-      "Sixty years.",
-      "No fear of humans.",
-      "Clubbed for food.",
-      "Every egg eaten.",
-      "Nobody noticed."
-    ],
-    "image_prompts": [
-      "extreme close-up of a dodo face with a hooked beak, harsh light",
-      "tight shot of a dodo eye, high contrast",
-      "close-up of a rat over a cracked egg, dramatic light",
-      "macro of a single dodo egg in a ground nest, stark light",
-      "tight shot of a dodo skeleton in a dark museum, cold light"
-    ]
-  },
-  {
     "id": "eastern-brown-snake",
     "photo_query": "eastern brown snake",
     "title": "This snake's venom stops your blood from clotting #shorts",
