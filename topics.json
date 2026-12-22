@@ -1,36 +1,5 @@
 [
   {
-    "id": "eastern-brown-snake",
-    "photo_query": "eastern brown snake",
-    "title": "This snake's venom stops your blood from clotting #shorts",
-    "description": "Eastern brown snakes cause most snakebite deaths in Australia; their venom uses up the clotting factors in blood. #shorts #nature #facts #didyouknow",
-    "tags": [
-      "eastern brown snake",
-      "snake",
-      "venom",
-      "australia",
-      "nature",
-      "facts",
-      "didyouknow",
-      "shorts"
-    ],
-    "script": "Australia's deadliest snake does not make you go numb. It makes you bleed. The eastern brown snake causes more snakebite deaths there than any other species. Its venom triggers clotting everywhere at once, using up your blood's ability to clot at all. Victims can collapse within minutes. Then they bleed from the gums and the bite. It lives in farmland and suburbs, right where people walk.",
-    "captions": [
-      "Australia's deadliest.",
-      "It makes you bleed.",
-      "Clotting runs out.",
-      "Collapse in minutes.",
-      "Right in the suburbs."
-    ],
-    "image_prompts": [
-      "extreme close-up of a brown snake head with dark eye, harsh light",
-      "macro of snake fangs, high contrast",
-      "close-up of a snake raised in an S-shape, dramatic light",
-      "tight shot of two puncture marks on skin, stark light",
-      "extreme close-up of a snake tongue in dry grass, cold light"
-    ]
-  },
-  {
     "id": "hells-fire-anemone",
     "photo_query": "actinodendron",
     "title": "Brush this sea anemone and your skin can die #shorts",
