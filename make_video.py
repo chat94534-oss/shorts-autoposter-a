@@ -28,6 +28,8 @@ import urllib.parse
 import urllib.request
 from zoneinfo import ZoneInfo
 
+import ledger
+
 # Force UTF-8 stdio so emoji/unicode in titles don't crash on Windows consoles.
 for _s in (sys.stdout, sys.stderr):
     try:
@@ -55,6 +57,10 @@ PUBLISH_SLOTS = [(10, 30), (13, 30), (16, 30), (19, 30)]  # 10:30a,1:30p,4:30p,7
 # Slots (0-based) that post a "Guess the Nightmare" quiz (quiz.py) instead of a
 # fact video, while quizzes.json still has unposted episodes.
 QUIZ_SLOTS = {2}  # 4:30p
+# Nothing goes public outside these channel-local times. A run that starts later
+# leaves its missed slots empty instead of posting at night.
+POST_WINDOW = ((10, 30), (21, 30))
+MAX_TOPIC_TRIES = 3  # topics tried per slot before the run gives up
 CAPTION_BAND = 300  # px reserved at the bottom for the caption over real photos
 
 VOICE = "en-US-AvaNeural"  # female narrator (warm, natural "Conversation" voice)
@@ -322,27 +328,29 @@ def generate_topic(avoid, tries=3):
     raise RuntimeError(f"topic generation failed after {tries} tries: {last}")
 
 
-def next_bank(topics):
-    """Return the next queued episode (top of the file), or stop cleanly if empty."""
-    if not topics:
-        os.makedirs(LOGS_DIR, exist_ok=True)
-        with open(BANK_EMPTY_FLAG, "w", encoding="utf-8") as f:
-            f.write(dt.datetime.now().isoformat() + "\n")
-            f.write("Topic bank is empty. Ask Claude to top up daily/topics.json.\n")
-        log("BANK EMPTY — daily/topics.json has no episodes left. "
-            "Ask Claude to add more. Skipping this run.")
-        sys.exit(0)
-    clear_flag(BANK_EMPTY_FLAG)  # bank has content again
-    return topics[0]
+def next_bank(topics, skip=()):
+    """Return the next queued episode (top of the file), or stop cleanly if empty.
 
-
-def remove_from_bank(topic_id):
-    """Delete a posted episode from topics.json so it's never reused."""
-    topics = load_json(TOPICS_FILE, [])
-    remaining = [t for t in topics if t.get("id") != topic_id]
-    if len(remaining) != len(topics):
-        save_json(TOPICS_FILE, remaining)
-    return len(remaining)
+    Topics that were posted before are passed over even if a refill puts them
+    back. `skip` holds ids that already failed during this run.
+    """
+    posted = ledger.posted_ids()
+    for t in topics:
+        if t["id"].lower() in posted:
+            log(f"  '{t['id']}' is in the bank but was already posted; skipping it.")
+        elif t["id"] not in skip:
+            clear_flag(BANK_EMPTY_FLAG)  # bank has content again
+            return t
+    if skip:
+        raise RuntimeError("no other topic left in the bank to try")
+    os.makedirs(LOGS_DIR, exist_ok=True)
+    with open(BANK_EMPTY_FLAG, "w", encoding="utf-8") as f:
+        f.write(dt.datetime.now().isoformat() + "\n")
+        f.write("Topic bank is empty. Ask Claude to top up daily/topics.json.\n")
+    # exit 1: an empty bank means nothing gets posted, so the run must show red
+    log("BANK EMPTY — daily/topics.json has no episodes left. "
+        "Ask Claude to add more.")
+    sys.exit(1)
 
 
 def find_topic(topics, topic_id):
@@ -418,6 +426,24 @@ def fetch_image(prompt, out_path, seed, tries=6):
 PEXELS_KEY = os.environ.get("PEXELS_API_KEY", "")
 
 
+def _fresh_first(photos):
+    """Put photos no earlier video used first, so footage isn't repeated.
+
+    Searches return the same top photos every time, so two videos about one
+    animal would otherwise show the same shots.
+    """
+    used = set(load_json(STATE_FILE, {}).get("photos_used", []))
+    return sorted(photos, key=lambda p: photo_key(p[0]) in used)
+
+
+def photo_key(url):
+    """Short stable id of a Pexels or iNaturalist photo, whatever its size."""
+    m = re.search(r"/photos/(\d+)/", url)
+    if not m:
+        return url
+    return ("pexels-" if "pexels" in url else "inat-") + m.group(1)
+
+
 def _valid_image(data):
     return (len(data) >= 3000
             and (data[:3] == b"\xff\xd8\xff"            # JPEG
@@ -453,8 +479,8 @@ def fetch_pexels_photos(query, count):
               if words and all(w in (p.get("alt") or "").lower() for w in words)]
     # portrait photos crop best into 9:16
     photos.sort(key=lambda p: 0 if p.get("height", 0) >= p.get("width", 1) else 1)
-    return [(p["src"]["large2x"], f"{p.get('photographer', '')} / Pexels")
-            for p in photos[:count]]
+    return _fresh_first([(p["src"]["large2x"], f"{p.get('photographer', '')} / Pexels")
+                         for p in photos])[:count]
 
 
 def fetch_inat_photos(query, count):
@@ -493,9 +519,7 @@ def fetch_inat_photos(query, count):
             if url:
                 out.append((url, p.get("attribution") or "iNaturalist"))
             break  # one best photo per observation for variety
-        if len(out) >= count:
-            break
-    return out
+    return _fresh_first(out)[:count]
 
 
 def download_photo(url, out_path):
@@ -632,9 +656,19 @@ def build_audio_bed(name="wind"):
     os.makedirs(ASSETS_DIR, exist_ok=True)
     log(f"Generating cached audio bed '{name}' (one-time)...")
     color, chain = BEDS[name]
-    run(["ffmpeg", "-y", "-f", "lavfi",
-         "-i", f"anoisesrc=color={color}:sample_rate=44100:duration=20",
-         "-af", chain, "-c:a", "aac", "-b:a", "128k", path])
+    try:
+        run(["ffmpeg", "-y", "-f", "lavfi",
+             "-i", f"anoisesrc=color={color}:sample_rate=44100:duration=20",
+             "-af", chain, "-c:a", "aac", "-b:a", "128k", path])
+    except RuntimeError as e:
+        if name == "wind":
+            raise
+        # background ambience must never cost a post
+        log(f"  bed '{name}' failed ({str(e).strip().splitlines()[-1][:200]}); "
+            "using 'wind'.")
+        if os.path.exists(path):
+            os.remove(path)
+        return build_audio_bed("wind")
     return path
 
 
@@ -714,6 +748,14 @@ def _per(audio_dur, n):
     return (audio_dur + (n - 1) * XFADE) / n
 
 
+class UploadBlocked(RuntimeError):
+    """YouTube refuses every upload right now (daily limit, expired sign-in)."""
+
+
+class UploadRejected(RuntimeError):
+    """YouTube refused this video, so nothing was posted."""
+
+
 def upload(video_path, topic, privacy, publish_at=None):
     """Call youtube_upload.py from the project root. Returns youtube url.
 
@@ -733,19 +775,22 @@ def upload(video_path, topic, privacy, publish_at=None):
     if p.returncode != 0:
         low = out.lower()
         if "uploadlimitexceeded" in low or "exceeded the number of videos" in low:
-            raise RuntimeError(
+            raise UploadBlocked(
                 "DAILY UPLOAD LIMIT reached (YouTube caps uploads per 24h, "
                 "stricter for new channels). Not an error in the pipeline — "
                 "the topic stays queued and the next scheduled run will retry.")
         if any(k in low for k in ("invalid_grant", "refresherror", "expired",
                                   "insufficient", "token has been expired",
-                                  "re-run: python youtube_authorize")):
+                                  "re-run: python youtube_authorize",
+                                  "missing token.json")):
             with open(TOKEN_EXPIRED_FLAG, "w", encoding="utf-8") as f:
                 f.write(dt.datetime.now().isoformat() + "\n")
                 f.write("YouTube token expired. Run:\n")
                 f.write("  .venv\\Scripts\\python.exe youtube_authorize.py\n")
-            raise RuntimeError("TOKEN EXPIRED — run youtube_authorize.py. "
-                               f"Uploader output:\n{out[-1500:]}")
+            raise UploadBlocked("TOKEN EXPIRED — run youtube_authorize.py. "
+                                f"Uploader output:\n{out[-1500:]}")
+        if re.search(r"HttpError 4\d\d", out):
+            raise UploadRejected(f"upload refused:\n{out[-1500:]}")
         raise RuntimeError(f"upload failed:\n{out[-1500:]}")
     # last line contains https://youtu.be/...
     clear_flag(TOKEN_EXPIRED_FLAG)  # a successful upload proves the token works
@@ -756,13 +801,44 @@ def upload(video_path, topic, privacy, publish_at=None):
     return url or "(uploaded; url not parsed)"
 
 
-def append_history(topic_id, url, privacy, day):
-    new = not os.path.exists(HISTORY_CSV)
-    with open(HISTORY_CSV, "a", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
-        if new:
-            w.writerow(["date", "topic_id", "privacy"])
-        w.writerow([day, topic_id, privacy])
+class WindowClosed(RuntimeError):
+    """Too early or too late in the day to make a video public now."""
+
+
+def now():
+    return dt.datetime.now(TZ)
+
+
+def check_window(publish_at):
+    """Refuse an immediate public post outside the posting window."""
+    t = now()
+    if publish_at is None and not (POST_WINDOW[0] <= (t.hour, t.minute) < POST_WINDOW[1]):
+        raise WindowClosed(f"{t:%H:%M} ET is outside the posting window")
+
+
+def claim_and_upload(video, topic, args, publish_at, day, photos=(), quiz=False):
+    """Post one finished video, at most once ever.
+
+    The topic is recorded as posted BEFORE the upload (see ledger.py). Only an
+    upload that YouTube clearly refused gives the topic back.
+    """
+    if args.privacy == "public":
+        check_window(publish_at)
+    privacy = "scheduled" if publish_at else args.privacy
+    ledger.claim(topic, day, privacy, photos=photos, quiz=quiz)
+    log(f"Uploading ({f'scheduled for {publish_at}' if publish_at else privacy})...")
+    try:
+        url = upload(video, topic, "private" if publish_at else privacy,
+                     publish_at=publish_at)
+    except (UploadBlocked, UploadRejected):
+        ledger.release(topic, day, privacy, quiz=quiz)
+        raise
+    except Exception:
+        # The connection may have died after YouTube took the video. Posting
+        # it again could make a repeat, so this topic stays used.
+        ledger.mark_unconfirmed(topic["id"], day, privacy)
+        raise
+    log(f"UPLOADED: {safe(url)}")
 
 
 def slots_filled_today():
@@ -773,7 +849,7 @@ def slots_filled_today():
     """
     if not os.path.exists(HISTORY_CSV):
         return 0
-    today = dt.datetime.now(TZ).date().isoformat()
+    today = now().date().isoformat()
     n = 0
     with open(HISTORY_CSV, newline="", encoding="utf-8") as f:
         for row in csv.reader(f):
@@ -788,9 +864,9 @@ def slot_publish_time(idx):
     None => publish immediately (the slot's post-time has passed this run).
     """
     h, m = PUBLISH_SLOTS[idx]
-    today = dt.datetime.now(TZ).date()
+    today = now().date()
     when = dt.datetime(today.year, today.month, today.day, h, m, tzinfo=TZ)
-    if when <= dt.datetime.now(TZ) + dt.timedelta(minutes=2):
+    if when <= now() + dt.timedelta(minutes=2):
         return None
     return when.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
@@ -798,10 +874,10 @@ def slot_publish_time(idx):
 # --------------------------------------------------------------------------- #
 # produce one video
 # --------------------------------------------------------------------------- #
-def produce_one(topics, state, args, publish_at):
+def produce_one(topics, state, args, publish_at, skip=()):
     """Build and upload a single video. publish_at (RFC3339 UTC) => scheduled."""
     # fixed at the start: a build that crosses midnight still fills today's slot
-    day = dt.datetime.now(TZ).date().isoformat()
+    day = now().date().isoformat()
     avoid = state.setdefault("subjects", [])
     seed_avoid = [t.get("subject", t["id"]) for t in topics]
 
@@ -815,14 +891,44 @@ def produce_one(topics, state, args, publish_at):
             generated = True
         except Exception as e:  # noqa: BLE001
             log(f"  topic generation unavailable ({e}); using topic bank.")
-            topic = next_bank(topics)
+            topic = next_bank(topics, skip)
     else:  # bank (default): consume the top of the queue
-        topic = next_bank(topics)
+        topic = next_bank(topics, skip)
     log(f"Topic [{'AI' if generated else 'bank'}]: {topic['id']} — {safe(topic['title'])}")
 
     stamp = dt.datetime.now().strftime("%Y%m%d-%H%M%S")
     run_dir = os.path.join(RUNS_DIR, f"{stamp}-{topic['id']}")
     os.makedirs(run_dir, exist_ok=True)
+    try:
+        video, credits, used_photos = build_fact(topic, run_dir)
+        log(f"Video ready: {video}")
+        if args.no_upload:
+            log(f"--no-upload set; skipping upload. Files kept in {run_dir}")
+            return
+        names = "; ".join(dict.fromkeys(c for c in credits if c))
+        if names:
+            topic = dict(topic, description=f"{topic['description']}\n\nPhotos: {names}")
+        claim_and_upload(video, topic, args, publish_at, day, used_photos)
+    except (WindowClosed, UploadBlocked, ledger.ClaimFailed):
+        raise  # not this topic's fault
+    except Exception as e:  # noqa: BLE001
+        raise TopicFailed(topic["id"], e) from e
+
+    # the video is safely on YouTube -> delete this run's local files
+    shutil.rmtree(run_dir, ignore_errors=True)
+    log("Done. Bank + history updated; run files deleted.")
+
+
+class TopicFailed(RuntimeError):
+    """This topic could not be made; another one may work."""
+
+    def __init__(self, topic_id, cause):
+        super().__init__(str(cause))
+        self.topic_id = topic_id
+
+
+def build_fact(topic, run_dir):
+    """Render a fact video. Returns (path, photo credits, ids of photos used)."""
 
     # 1) narration
     log(f"Generating narration (edge-tts / {VOICE})...")
@@ -841,7 +947,7 @@ def produce_one(topics, state, args, publish_at):
         photos = fetch_inat_photos(subject, n)
     if photos:
         log(f"Found {len(photos)} real photo(s) for '{subject}'.")
-    credits = []
+    credits, used_photos = [], []
     for i, prompt in enumerate(prompts, 1):
         raw = os.path.join(run_dir, f"raw{i}.jpg")
         done = False
@@ -850,6 +956,7 @@ def produce_one(topics, state, args, publish_at):
             try:
                 download_photo(purl, raw)
                 credits.append(who)
+                used_photos.append(photo_key(purl))
                 log(f"Scene {i}/{n}: real photo ({who}).")
                 done = True
             except Exception as e:  # noqa: BLE001
@@ -883,9 +990,6 @@ def produce_one(topics, state, args, publish_at):
                         f"crop={W}:{H}", img])
         log(f"Building animated clip {i}/{n}...")
         kenburns_clip(img, os.path.join(run_dir, f"clip{i}.mp4"), per, i)
-    if credits:
-        names = "; ".join(dict.fromkeys(c for c in credits if c))
-        topic["description"] = topic["description"] + f"\n\nPhotos: {names}"
 
     # 3) captions + assemble (with animated overlays)
     log("Writing captions and assembling video...")
@@ -894,35 +998,7 @@ def produce_one(topics, state, args, publish_at):
     look = random.Random(topic["id"])
     bed = build_audio_bed(look.choice(sorted(BEDS)))
     video = assemble(run_dir, n, audio_dur, atmos, bed, look.choice(TRANSITIONS))
-    log(f"Video ready: {video}")
-
-    # 4) upload (scheduled if publish_at given, else per --privacy)
-    if args.no_upload:
-        log(f"--no-upload set; skipping upload. Files kept in {run_dir}")
-        return
-    if publish_at:
-        log(f"Uploading (scheduled for {publish_at})...")
-        url = upload(video, topic, "private", publish_at=publish_at)
-        logged_privacy = "scheduled"
-    else:
-        log(f"Uploading ({args.privacy})...")
-        url = upload(video, topic, args.privacy)
-        logged_privacy = args.privacy
-    log(f"UPLOADED: {safe(url)}")
-
-    # 5) record success
-    if not generated:
-        left = remove_from_bank(topic["id"])  # consume: delete from the queue
-        log(f"Removed '{topic['id']}' from bank ({left} episodes left).")
-    subject = topic.get("subject", topic["id"])
-    if subject.lower() not in {s.lower() for s in state.setdefault("subjects", [])}:
-        state["subjects"].append(subject)  # avoid future repeats (both sources)
-    save_json(STATE_FILE, state)
-    append_history(topic["id"], url, logged_privacy, day)
-
-    # 6) the video is safely on YouTube -> delete this run's local files
-    shutil.rmtree(run_dir, ignore_errors=True)
-    log("Done. Bank + history updated; run files deleted.")
+    return video, credits, used_photos
 
 
 def _quiz_ready(state):
@@ -933,6 +1009,29 @@ def _quiz_ready(state):
     except Exception as e:  # noqa: BLE001
         log(f"  quiz unavailable ({e}); making a normal video.")
         return False
+
+
+def fill_slot(args, publish_at):
+    """Post a fact video, trying other topics if one can't be made.
+
+    A topic that fails goes to the back of the queue. Before this, one bad topic
+    at the top blocked the channel for days (Oct 21-26 and Dec 18-21).
+    """
+    skip = set()
+    while True:
+        topics = load_json(TOPICS_FILE, [])
+        state = load_json(STATE_FILE, {"used": []})
+        try:
+            produce_one(topics, state, args, publish_at, skip)
+            return
+        except TopicFailed as e:
+            skip.add(e.topic_id)
+            ledger.defer(e.topic_id)
+            if len(skip) >= MAX_TOPIC_TRIES:
+                raise
+            why = (str(e).strip().splitlines() or ["?"])[-1][:200]
+            log(f"  '{e.topic_id}' failed ({why}); moved to the back of the bank, "
+                "trying the next topic.")
 
 
 # --------------------------------------------------------------------------- #
@@ -989,15 +1088,21 @@ def main():
         topics = load_json(TOPICS_FILE, [])
         state = load_json(STATE_FILE, {"used": []})
         try:
+            check_window(publish_at)  # don't build what can't be posted
             if idx in QUIZ_SLOTS and _quiz_ready(state):
                 try:
                     import quiz
                     quiz.produce_quiz(state, args, publish_at)
                     continue
+                except (WindowClosed, UploadBlocked, ledger.ClaimFailed):
+                    raise
                 except Exception as e:  # noqa: BLE001
                     # a quiz problem must never cost the slot
                     log(f"  quiz failed ({e}); making a normal video instead.")
-            produce_one(topics, state, args, publish_at=publish_at)
+            fill_slot(args, publish_at)
+        except WindowClosed as e:
+            log(f"{e}; leaving {total - idx} slot(s) empty today.")
+            return
         except Exception as e:  # noqa: BLE001
             # stop (next cron run picks up the rest) and exit 1 so the run shows red
             raise RuntimeError(f"slot {idx + 1} failed ({e}); {total - idx} slot(s) "
