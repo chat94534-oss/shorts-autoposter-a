@@ -1,36 +1,5 @@
 [
   {
-    "id": "gifblaar-poison-leaf",
-    "photo_query": "dichapetalum cymosum",
-    "title": "This plant makes the same poison used to kill rats #shorts",
-    "description": "Gifblaar, a South African shrub, contains fluoroacetate and is one of the region's deadliest plants for cattle. #shorts #nature #facts #didyouknow",
-    "tags": [
-      "gifblaar",
-      "poisonous plant",
-      "cattle",
-      "south africa",
-      "nature",
-      "facts",
-      "didyouknow",
-      "shorts"
-    ],
-    "script": "In South Africa grows a shrub that makes the same poison humans use to kill rats. Gifblaar, meaning poison leaf, is loaded with fluoroacetate. It sprouts fresh green leaves in spring before the grass, so hungry cattle eat it first. A few mouthfuls can kill a cow. The poison shuts down how cells make energy. Animals often seem fine, then drop dead from heart failure when they start walking.",
-    "captions": [
-      "Rat poison in a leaf.",
-      "Green before the grass.",
-      "Cattle eat it first.",
-      "A few mouthfuls.",
-      "They drop dead."
-    ],
-    "image_prompts": [
-      "extreme close-up of glossy green poison leaves, harsh light",
-      "macro of a cow tongue wrapping a leaf, high contrast",
-      "tight shot of a cow eye, dramatic light",
-      "close-up of a cow collapsing in dry grass, stark light",
-      "extreme close-up of a leaf under a cold sky, cold light"
-    ]
-  },
-  {
     "id": "funeral-bell-galerina",
     "photo_query": "galerina marginata",
     "title": "This little brown mushroom carries the death cap poison #shorts",
