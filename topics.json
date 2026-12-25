@@ -1,36 +1,5 @@
 [
   {
-    "id": "great-barrier-reef-2016-bleaching",
-    "photo_query": "coral bleaching",
-    "title": "A heatwave killed a third of the Great Barrier Reef's coral in months #shorts",
-    "description": "The 2016 marine heatwave bleached the Great Barrier Reef and killed about 30% of its shallow-water corals. #shorts #nature #facts #didyouknow",
-    "tags": [
-      "great barrier reef",
-      "coral bleaching",
-      "coral",
-      "heatwave",
-      "nature",
-      "facts",
-      "didyouknow",
-      "shorts"
-    ],
-    "script": "In 2016, a marine heatwave killed about a third of the Great Barrier Reef's coral in a matter of months. Corals live with algae inside their tissue that feed them. When water gets too hot, the coral spits them out and turns bone white. That is bleaching. It is starvation. In the hottest north, entire reefs died and were coated in slime and algae. It has happened again since.",
-    "captions": [
-      "A third of the coral.",
-      "Too-hot water.",
-      "Bone white.",
-      "Starving.",
-      "It happened again."
-    ],
-    "image_prompts": [
-      "extreme close-up of bone-white bleached coral, harsh light",
-      "macro of coral polyps fading, high contrast",
-      "close-up of white coral against blue water, dramatic light",
-      "tight shot of dead coral coated in brown algae, stark light",
-      "extreme close-up of a single bleached coral branch, cold light"
-    ]
-  },
-  {
     "id": "dead-horse-arum",
     "photo_query": "helicodiceros muscivorus",
     "title": "This flower pretends to be a rotting corpse #shorts",
