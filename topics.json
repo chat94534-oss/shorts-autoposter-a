@@ -1,36 +1,5 @@
 [
   {
-    "id": "titanoboa",
-    "photo_query": "titanoboa",
-    "title": "A snake longer than a bus once hunted here #shorts",
-    "description": "Titanoboa lived about 58 to 60 million years ago in Colombia, reaching around 13 metres and over a tonne. #shorts #nature #facts #didyouknow",
-    "tags": [
-      "titanoboa",
-      "snakes",
-      "prehistoric",
-      "fossils",
-      "nature",
-      "facts",
-      "didyouknow",
-      "shorts"
-    ],
-    "script": "This snake was longer than a bus and weighed more than a tonne. Titanoboa ruled the swamps of Colombia about sixty million years ago, not long after the dinosaurs vanished. It grew to around thirteen metres. At its thickest, its body would have reached your waist. A coal mine gave up its bones, among giant turtles and crocodile relatives. Some of those crocodile relatives may well have been its prey.",
-    "captions": [
-      "Longer than a bus.",
-      "Over a tonne.",
-      "Waist-high body.",
-      "Found in a coal mine.",
-      "Crocodiles were prey."
-    ],
-    "image_prompts": [
-      "extreme close-up of a colossal snake eye and wet scales, harsh light",
-      "tight shot of a giant snake head rising from a swamp, high contrast",
-      "macro of a huge fossil vertebra in black coal, dramatic light",
-      "close-up of thick snake coils around a crocodile, stark light",
-      "tight shot of a giant forked tongue, cold light"
-    ]
-  },
-  {
     "id": "megalodon",
     "photo_query": "megalodon tooth",
     "title": "This shark ate whales with teeth as long as your hand #shorts",
