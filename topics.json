@@ -1,36 +1,5 @@
 [
   {
-    "id": "tiger-keelback-snake",
-    "photo_query": "rhabdophis tigrinus",
-    "title": "This snake steals poison from the toads it eats #shorts",
-    "description": "The tiger keelback eats toxic toads, stores their poison in neck glands and can pass the toxins to its young. #shorts #nature #facts #didyouknow",
-    "tags": [
-      "tiger keelback",
-      "snakes",
-      "toads",
-      "poison",
-      "nature",
-      "facts",
-      "didyouknow",
-      "shorts"
-    ],
-    "script": "This snake steals its poison from the animals it eats. The tiger keelback of Asia swallows toxic toads whole. Instead of dying, it moves their toxins into glands along the back of its neck. When a predator strikes, the snake arches and offers up its neck. Bite down, and poison bursts into your mouth and eyes. Mothers can even pass the stolen toxins to their babies before they hatch.",
-    "captions": [
-      "Stolen poison.",
-      "It swallows toxic toads.",
-      "Stored in its neck.",
-      "It dares you to bite.",
-      "Babies hatch armed."
-    ],
-    "image_prompts": [
-      "extreme close-up of a snake head with orange and black scales, harsh light",
-      "tight shot of a snake jaw stretched over a toad, high contrast",
-      "macro of raised glands on a snake neck, dramatic light",
-      "close-up of white poison droplets on snake scales, stark light",
-      "macro of a baby snake breaking out of an egg, cold light"
-    ]
-  },
-  {
     "id": "titanoboa",
     "photo_query": "titanoboa",
     "title": "A snake longer than a bus once hunted here #shorts",
