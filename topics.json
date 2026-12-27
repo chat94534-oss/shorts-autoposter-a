@@ -1,36 +1,5 @@
 [
   {
-    "id": "quail-coturnism",
-    "photo_query": "common quail",
-    "title": "Eating this bird can dissolve your muscles #shorts",
-    "description": "Coturnism is a rare poisoning caused by eating migrating common quail. It breaks down muscle, and its cause is still unproven. #shorts #nature #facts #didyouknow",
-    "tags": [
-      "quail",
-      "coturnism",
-      "poison",
-      "birds",
-      "nature",
-      "facts",
-      "didyouknow",
-      "shorts"
-    ],
-    "script": "Some people eat this bird and their muscles start to dissolve. It is called coturnism, and it comes from common quail caught during migration. Hours after the meal, the pain begins. Muscle cells burst and flood the blood with debris that can shut down the kidneys. The urine turns dark brown. Most quail are perfectly safe. Scientists suspect something toxic the birds eat along the way, but nobody has ever proven what.",
-    "captions": [
-      "Dinner that dissolves you.",
-      "Only during migration.",
-      "Muscle cells burst.",
-      "Kidneys can fail.",
-      "Nobody knows why."
-    ],
-    "image_prompts": [
-      "extreme close-up of a quail eye and speckled feathers, harsh light",
-      "tight shot of a roasted quail on a dark plate, high contrast",
-      "macro of red muscle fibers tearing apart, dramatic light",
-      "close-up of a quail beak picking up seeds, stark light",
-      "tight shot of a quail crouched in dry grass, cold light"
-    ]
-  },
-  {
     "id": "tiger-keelback-snake",
     "photo_query": "rhabdophis tigrinus",
     "title": "This snake steals poison from the toads it eats #shorts",
