@@ -656,5 +656,146 @@
         "clue": "It hunts penguins at the edge of the ice."
       }
     ]
+  },
+  {
+    "id": "quiz-spiders",
+    "theme": "SCARY SPIDERS",
+    "headline": "Guess these 5 scary spiders from one close-up",
+    "tags": [
+      "animal quiz",
+      "guess the animal",
+      "spiders",
+      "quiz",
+      "creepy animals",
+      "nature",
+      "wildlife",
+      "shorts"
+    ],
+    "items": [
+      {
+        "name": "Wolf spider",
+        "photo_query": "Lycosidae",
+        "clue": "Mothers carry their babies piled on their backs."
+      },
+      {
+        "name": "Huntsman spider",
+        "photo_query": "Sparassidae",
+        "clue": "The biggest of its kind spans thirty centimetres."
+      },
+      {
+        "name": "Golden silk orb-weaver",
+        "photo_query": "Trichonephila clavipes",
+        "clue": "Its golden webs can catch small birds."
+      },
+      {
+        "name": "Fishing spider",
+        "photo_query": "Dolomedes",
+        "clue": "It runs on water and catches small fish."
+      },
+      {
+        "name": "Sydney funnel-web",
+        "photo_query": "Atrax robustus",
+        "clue": "Its venom attacks the human nervous system fast."
+      },
+      {
+        "name": "Spitting spider",
+        "photo_query": "Scytodes",
+        "clue": "It traps prey by spitting venomous glue."
+      }
+    ]
+  },
+  {
+    "id": "quiz-sharks",
+    "theme": "DEADLY SHARKS",
+    "headline": "Guess these 5 deadly sharks from one close-up",
+    "tags": [
+      "animal quiz",
+      "guess the animal",
+      "sharks",
+      "quiz",
+      "ocean",
+      "nature",
+      "wildlife",
+      "shorts"
+    ],
+    "items": [
+      {
+        "name": "Great white shark",
+        "photo_query": "Carcharodon carcharias",
+        "clue": "A famous film made beachgoers terrified of it."
+      },
+      {
+        "name": "Hammerhead shark",
+        "photo_query": "Sphyrnidae",
+        "clue": "Its eyes sit at the ends of its head."
+      },
+      {
+        "name": "Tiger shark",
+        "photo_query": "Galeocerdo cuvier",
+        "clue": "It has eaten licence plates and tyres."
+      },
+      {
+        "name": "Bull shark",
+        "photo_query": "Carcharhinus leucas",
+        "clue": "It can swim far up freshwater rivers."
+      },
+      {
+        "name": "Nurse shark",
+        "photo_query": "Ginglymostoma cirratum",
+        "clue": "It sucks prey out of holes like a vacuum."
+      },
+      {
+        "name": "Wobbegong",
+        "photo_query": "Orectolobidae",
+        "clue": "Its fringed beard makes it look like seaweed."
+      }
+    ]
+  },
+  {
+    "id": "quiz-armored",
+    "theme": "SPIKES AND ARMOR",
+    "headline": "Guess these 5 armored animals from one close-up",
+    "tags": [
+      "animal quiz",
+      "guess the animal",
+      "quiz",
+      "armored animals",
+      "nature",
+      "wildlife",
+      "creepy animals",
+      "shorts"
+    ],
+    "items": [
+      {
+        "name": "Hedgehog",
+        "photo_query": "Erinaceus europaeus",
+        "clue": "It rolls into a tight ball of spines."
+      },
+      {
+        "name": "Porcupine",
+        "photo_query": "Erethizon dorsatum",
+        "clue": "Its quills have barbs that dig deeper."
+      },
+      {
+        "name": "Armadillo",
+        "photo_query": "Dasypus novemcinctus",
+        "clue": "It can carry the bacteria behind leprosy."
+      },
+      {
+        "name": "Snapping turtle",
+        "photo_query": "Chelydra serpentina",
+        "clue": "Its powerful bite can badly injure fingers."
+      },
+      {
+        "name": "Echidna",
+        "photo_query": "Tachyglossus aculeatus",
+        "clue": "A spiny mammal that lays eggs."
+      },
+      {
+        "name": "Horned lizard",
+        "photo_query": "Phrynosoma",
+        "clue": "It squirts blood from its eyes."
+      }
+    ]
   }
 ]

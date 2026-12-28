@@ -804,5 +804,1059 @@
       "close-up of armored jaws snapping on a fish, stark light",
       "tight shot of a gouged fossil bone plate, cold light"
     ]
+  },
+  {
+    "id": "rabies-hydrophobia",
+    "photo_query": "rabies bat",
+    "title": "Once this virus shows symptoms, you are almost certainly dead",
+    "description": "Rabies is close to 100 percent fatal once symptoms begin, and it makes its victims terrified of water. #nature #facts #didyouknow",
+    "tags": [
+      "rabies",
+      "virus",
+      "bats",
+      "disease",
+      "zoonosis",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "Once rabies shows symptoms, almost nobody survives. The virus creeps up your nerves toward the brain for weeks, sometimes months, while you feel nothing at all. Then it arrives. Victims become agitated, confused, and terrified of water, because every attempt to swallow sends the throat into violent spasms. A bat bite can be smaller than a pinprick. Most people never feel it. So would you know if you had been bitten?",
+    "captions": [
+      "Almost 100% fatal.",
+      "It climbs your nerves.",
+      "Then it hits the brain.",
+      "Water causes spasms.",
+      "Would you feel the bite?"
+    ],
+    "image_prompts": [
+      "extreme close-up of a snarling bat face with tiny needle teeth, harsh light",
+      "macro of two tiny puncture marks on pale skin, cold light",
+      "tight shot of a glowing nerve fibre network in darkness, high contrast",
+      "close-up of a hand gripping a glass of water, trembling, stark light",
+      "tight shot of a bat hanging in a dark attic, eyes glinting"
+    ]
+  },
+  {
+    "id": "tularemia-rabbit-fever",
+    "photo_query": "Francisella tularensis",
+    "title": "Ten bacteria from a dead rabbit can put you in hospital",
+    "description": "Tularemia, or rabbit fever, can infect a person with as few as ten bacteria, and mowing over a carcass can spread it. #nature #facts #didyouknow",
+    "tags": [
+      "tularemia",
+      "rabbit fever",
+      "bacteria",
+      "rabbits",
+      "disease",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "As few as ten bacteria from a dead rabbit can make you seriously ill. The disease is tularemia, also called rabbit fever. Hunters catch it by skinning infected animals, and it can slip in through a tiny cut or an eye. On one American island, people caught it just by mowing lawns, because the blades blew infected dust into the air. Governments once tested it as a weapon. Still want to touch that rabbit?",
+    "captions": [
+      "Ten bacteria.",
+      "Rabbit fever.",
+      "Through a tiny cut.",
+      "Lawnmowers spread it.",
+      "Once tested as a weapon."
+    ],
+    "image_prompts": [
+      "extreme close-up of a wild rabbit's eye, dark and glassy, harsh light",
+      "macro of rod-shaped bacteria glowing under a microscope, high contrast",
+      "tight shot of a hunter's gloved hand holding rabbit fur, cold light",
+      "close-up of spinning mower blades kicking up dust, stark light",
+      "tight shot of a dead rabbit in long grass, dramatic shadow"
+    ]
+  },
+  {
+    "id": "psittacosis-parrot-fever",
+    "photo_query": "parrot",
+    "title": "The pet bird panic that shut down America's parrot trade",
+    "description": "Psittacosis spreads from the dried droppings of infected birds, and a 1929 outbreak caused a parrot import ban. #nature #facts #didyouknow",
+    "tags": [
+      "parrot fever",
+      "psittacosis",
+      "parrots",
+      "birds",
+      "bacteria",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "In 1929, a pet parrot could kill you. Imported parrots were spreading psittacosis, a bacterial pneumonia, across America and Europe. You didn't have to be bitten. You only had to breathe the dust of their dried droppings. Hundreds fell sick and dozens died, so the United States banned parrot imports. The bacteria still turns up in pet birds today. How often do you clean your bird's cage?",
+    "captions": [
+      "1929: a parrot could kill you.",
+      "Pneumonia from birds.",
+      "Just breathe the dust.",
+      "Parrots were banned.",
+      "It still exists."
+    ],
+    "image_prompts": [
+      "extreme close-up of a parrot's eye and hooked beak, harsh light",
+      "macro of dry dust drifting from a birdcage floor, high contrast",
+      "tight shot of a parrot puffed up and sick on a perch, cold light",
+      "close-up of a cough into a hand, dust in the air, stark light",
+      "tight shot of a dirty birdcage tray, dramatic shadow"
+    ]
+  },
+  {
+    "id": "herpes-b-macaque",
+    "photo_query": "Macaca mulatta",
+    "title": "Why scientists fear a scratch from this monkey",
+    "description": "Macaque monkeys carry herpes B virus harmlessly, but in humans untreated infection is fatal in about 70 percent of cases. #nature #facts #didyouknow",
+    "tags": [
+      "herpes b",
+      "macaque",
+      "monkeys",
+      "virus",
+      "zoonosis",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "A scratch from this monkey can kill you. Macaques carry herpes B virus their whole lives, usually without getting sick. In a human it is a different story. The virus heads for the brain and spinal cord, and without fast treatment about seven in ten infected people die. Lab workers have died from a single bite or a splash in the eye. And tourists feed these monkeys by hand. Would you?",
+    "captions": [
+      "One scratch.",
+      "Harmless to them.",
+      "Deadly to us.",
+      "7 in 10 die untreated.",
+      "Would you feed it?"
+    ],
+    "image_prompts": [
+      "extreme close-up of a macaque baring its fangs, harsh light",
+      "macro of a fresh red scratch on a forearm, cold light",
+      "tight shot of a macaque's intense eyes staring at camera, high contrast",
+      "close-up of a gloved lab hand holding a syringe, stark light",
+      "tight shot of a macaque hand grabbing food from a human hand"
+    ]
+  },
+  {
+    "id": "giraffe-birth-drop",
+    "photo_query": "giraffe calf",
+    "title": "A baby giraffe's life starts with a two-metre fall",
+    "description": "Giraffes give birth standing up, so calves drop around two metres to the ground, and many do not survive their first year. #nature #facts #didyouknow",
+    "tags": [
+      "giraffe",
+      "birth",
+      "baby animals",
+      "africa",
+      "predators",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "A baby giraffe is born by falling two metres onto the ground. Giraffe mothers give birth standing up, so the calf drops head first and hits the dirt hard. The shock snaps the umbilical cord and jolts it into breathing. Within an hour it has to stand, because lions and hyenas can smell the birth. Even then, up to half of all calves die in their first year. Rough start, right?",
+    "captions": [
+      "Born by falling.",
+      "Two metres down.",
+      "The shock starts its breathing.",
+      "Stand within an hour.",
+      "Half won't survive."
+    ],
+    "image_prompts": [
+      "extreme close-up of a newborn giraffe calf's wet face, harsh light",
+      "tight shot of long legs of a giraffe mother standing, dramatic light",
+      "close-up of a wet calf crumpled on red dirt, high contrast",
+      "macro of a lion's eyes watching through grass, cold light",
+      "tight shot of a shaky calf struggling to stand, stark backlight"
+    ]
+  },
+  {
+    "id": "chicken-hunts-mice",
+    "photo_query": "Gallus gallus domesticus",
+    "title": "Your chickens would happily hunt and eat a mouse",
+    "description": "Domestic chickens are omnivores that will chase, kill and swallow mice, frogs and small snakes. #nature #facts #didyouknow",
+    "tags": [
+      "chickens",
+      "farm animals",
+      "predators",
+      "mice",
+      "dinosaurs",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "Your backyard chickens are hunters. Throw a mouse into a flock and they will chase it, peck it to death, and fight over the body. Then the winner swallows it whole, tail last. Chickens are omnivores, and they eat frogs, lizards and small snakes too. Scientists have filmed it many times. Their closest relatives in deep history were feathered dinosaurs. Still think they only eat seeds?",
+    "captions": [
+      "Chickens hunt.",
+      "They chase mice.",
+      "Then swallow them whole.",
+      "Frogs and snakes too.",
+      "Dinosaur relatives."
+    ],
+    "image_prompts": [
+      "extreme close-up of a hen's eye and sharp beak, harsh light",
+      "tight shot of a chicken lunging with its beak open, high contrast",
+      "close-up of a mouse tail hanging from a hen's beak, stark light",
+      "macro of scaly chicken feet with claws in dirt, cold light",
+      "tight shot of several hens fighting over food, dramatic light"
+    ]
+  },
+  {
+    "id": "horse-cannot-vomit",
+    "photo_query": "horse",
+    "title": "A horse can't throw up, and that can kill it",
+    "description": "Horses almost never vomit because of a powerful valve at the stomach, so a blocked or bloated stomach can rupture. #nature #facts #didyouknow",
+    "tags": [
+      "horses",
+      "colic",
+      "animal anatomy",
+      "farm animals",
+      "vets",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "A horse cannot throw up, and that can kill it. A one-way muscle valve at the top of its stomach clamps shut so tightly that food can only go down. So when a horse eats something bad or its gut fills with gas, there is no way out. The stomach can stretch until it bursts. Colic, the gut pain behind this, is a leading killer of horses. Ever seen a horse roll in pain?",
+    "captions": [
+      "A horse can't throw up.",
+      "A one-way valve.",
+      "Gas can't escape.",
+      "The stomach can burst.",
+      "Colic kills."
+    ],
+    "image_prompts": [
+      "extreme close-up of a horse's wide frightened eye, harsh light",
+      "tight shot of flared horse nostrils breathing hard, high contrast",
+      "close-up of a horse lying on its side in straw, stark light",
+      "macro of a vet's stethoscope on horse skin, cold light",
+      "tight shot of a horse rolling in dust, dramatic light"
+    ]
+  },
+  {
+    "id": "capnocytophaga-dog-lick",
+    "photo_query": "dog mouth",
+    "title": "The germ in your dog's mouth that can cost you your legs",
+    "description": "Capnocytophaga canimorsus lives in most dogs' mouths and, rarely, causes sepsis severe enough to require amputations. #nature #facts #didyouknow",
+    "tags": [
+      "dogs",
+      "bacteria",
+      "sepsis",
+      "pets",
+      "capnocytophaga",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "A lick from a dog cost one man both his legs. A bacterium called Capnocytophaga lives harmlessly in the mouths of most dogs. Very rarely it slips into a person's blood through a scratch or a lick. Then it can trigger sepsis so fast that the blood clots and skin turns black. In 2018 a Wisconsin man lost both legs and parts of both arms. Does your dog lick your cuts?",
+    "captions": [
+      "One lick.",
+      "Most dogs carry it.",
+      "Into the blood.",
+      "Skin turns black.",
+      "Do you let it lick cuts?"
+    ],
+    "image_prompts": [
+      "extreme close-up of a dog's tongue and teeth, harsh light",
+      "macro of rod-shaped bacteria on a dark background, high contrast",
+      "tight shot of a dog licking a scratch on a hand, cold light",
+      "close-up of a hospital wristband on a pale arm, stark light",
+      "tight shot of a dog's eyes looking up, dramatic shadow"
+    ]
+  },
+  {
+    "id": "poison-ivy-urushiol",
+    "photo_query": "Toxicodendron radicans",
+    "title": "Poison ivy's oil can still burn you five years later",
+    "description": "Urushiol, the oil in poison ivy, causes rashes in tiny amounts, stays active on objects for years, and its smoke can harm the lungs. #nature #facts #didyouknow",
+    "tags": [
+      "poison ivy",
+      "plants",
+      "urushiol",
+      "rash",
+      "toxic plants",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "The oil in poison ivy can still burn your skin five years later. It's called urushiol, and less than a grain of salt's worth is enough to blister most people. It clings to gloves, tools and pet fur, and stays active for years. Burning the plant is worse. The oil rides the smoke, and breathing it can inflame your lungs from the inside. Leaves of three, let it be?",
+    "captions": [
+      "Five years later.",
+      "A speck is enough.",
+      "It clings to everything.",
+      "Never burn it.",
+      "Leaves of three..."
+    ],
+    "image_prompts": [
+      "extreme close-up of shiny three-leaf poison ivy, harsh light",
+      "macro of an oily droplet on a green leaf, high contrast",
+      "tight shot of a red blistered rash on a wrist, cold light",
+      "close-up of smoke rising from burning green leaves, stark light",
+      "tight shot of a dog's fur brushing through ivy leaves"
+    ]
+  },
+  {
+    "id": "jimsonweed-jamestown",
+    "photo_query": "Datura stramonium",
+    "title": "The salad that drove an army mad for 11 days",
+    "description": "In 1676, British soldiers at Jamestown ate jimsonweed and acted out of their minds for eleven days. #nature #facts #didyouknow",
+    "tags": [
+      "jimsonweed",
+      "datura",
+      "toxic plants",
+      "history",
+      "jamestown",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "In 1676, a salad drove a group of soldiers mad for eleven days. British troops sent to Jamestown, Virginia, cooked up a wild weed. Within hours they were blowing feathers into the air, grinning at each other, and sitting naked in corners. They had to be locked up so they didn't hurt themselves. The plant is jimsonweed, and it still poisons people today. It grows in ordinary fields. Would you recognise it?",
+    "captions": [
+      "One salad.",
+      "Eleven days of madness.",
+      "Naked in corners.",
+      "Locked up.",
+      "It's still everywhere."
+    ],
+    "image_prompts": [
+      "extreme close-up of a white trumpet datura flower, harsh light",
+      "macro of a spiky datura seed pod splitting open, high contrast",
+      "tight shot of dilated black pupils in an eye, cold light",
+      "close-up of black datura seeds in a palm, stark light",
+      "tight shot of datura leaves at night in torchlight"
+    ]
+  },
+  {
+    "id": "ackee-vomiting-sickness",
+    "photo_query": "Blighia sapida",
+    "title": "Jamaica's national fruit can poison you if it's picked too soon",
+    "description": "Unripe ackee contains hypoglycin A, which crashes blood sugar and causes Jamaican vomiting sickness. #nature #facts #didyouknow",
+    "tags": [
+      "ackee",
+      "jamaica",
+      "toxic fruit",
+      "plants",
+      "poison",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "Jamaica's national fruit can kill you if you open it too soon. Ackee is only safe once its pod splits open by itself on the tree. Unripe, it is full of a toxin called hypoglycin. It stops your body making sugar, so blood sugar crashes, vomiting starts, and some victims fall into a coma. The shiny black seeds are always poisonous. Would you wait for the pod to open?",
+    "captions": [
+      "National fruit.",
+      "Deadly if unripe.",
+      "Blood sugar crashes.",
+      "Seeds always toxic.",
+      "Wait for it to open."
+    ],
+    "image_prompts": [
+      "extreme close-up of a red ackee pod splitting open, harsh light",
+      "macro of shiny black ackee seeds on yellow flesh, high contrast",
+      "tight shot of closed unripe ackee pods on a branch, cold light",
+      "close-up of a glucose meter reading low, stark light",
+      "tight shot of ackee fruit clusters against dark leaves"
+    ]
+  },
+  {
+    "id": "candida-auris-superbug",
+    "photo_query": "Candida auris",
+    "title": "A fungus doctors call an urgent threat",
+    "description": "Candida auris spreads through hospitals, survives on surfaces for weeks and resists many antifungal drugs. #nature #facts #didyouknow",
+    "tags": [
+      "candida auris",
+      "fungus",
+      "superbug",
+      "hospitals",
+      "disease",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "There's a fungus spreading through hospitals that many drugs can't kill. Candida auris was first found in 2009, in a patient's ear in Japan. Now it's on every inhabited continent. It survives for weeks on bed rails and equipment, and normal cleaners often fail. For sick patients it gets into the blood, and in some outbreaks more than a third of those infected died. How did it appear so fast?",
+    "captions": [
+      "A fungus drugs can't kill.",
+      "Found in 2009.",
+      "Now worldwide.",
+      "It lives on surfaces.",
+      "How did it spread so fast?"
+    ],
+    "image_prompts": [
+      "extreme close-up of white yeast colonies on a petri dish, harsh light",
+      "macro of oval fungal cells under a microscope, high contrast",
+      "tight shot of a steel hospital bed rail, cold light",
+      "close-up of a gloved hand swabbing a surface, stark light",
+      "tight shot of an IV drip line in dim hospital light"
+    ]
+  },
+  {
+    "id": "tetanus-lockjaw",
+    "photo_query": "Clostridium tetani",
+    "title": "The soil germ that can lock your jaw shut",
+    "description": "Tetanus bacteria live in soil and make a toxin that causes muscle spasms strong enough to break bones. #nature #facts #didyouknow",
+    "tags": [
+      "tetanus",
+      "lockjaw",
+      "bacteria",
+      "soil",
+      "disease",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "A germ in ordinary dirt can lock your jaw shut. Tetanus bacteria live in soil and enter through wounds, even a thorn prick. Their toxin stops muscles from relaxing. The jaw clenches first, then the face twists into a fixed grin. Soon the back arches so violently that spasms can break bones. Even with hospital care, about one in ten patients dies. When was your last tetanus shot?",
+    "captions": [
+      "Germs in dirt.",
+      "Through a thorn.",
+      "The jaw locks.",
+      "Spasms break bones.",
+      "When was your last shot?"
+    ],
+    "image_prompts": [
+      "extreme close-up of a rusty nail in dark soil, harsh light",
+      "macro of drumstick-shaped bacteria under a microscope, high contrast",
+      "tight shot of a thorn piercing a fingertip, cold light",
+      "close-up of a clenched jaw and gritted teeth, stark light",
+      "tight shot of a vaccine needle and vial, dramatic light"
+    ]
+  },
+  {
+    "id": "lake-nyos-limnic-eruption",
+    "photo_query": "Lake Nyos",
+    "title": "The lake that suffocated 1,746 people in one night",
+    "description": "In 1986 Lake Nyos in Cameroon released a cloud of carbon dioxide that killed 1,746 people and thousands of animals. #nature #facts #didyouknow",
+    "tags": [
+      "lake nyos",
+      "cameroon",
+      "carbon dioxide",
+      "disasters",
+      "geology",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "One night in 1986, a lake killed 1,746 people without a sound. Lake Nyos in Cameroon had been quietly soaking up carbon dioxide from magma below. Then something disturbed it, and the gas burst out all at once. Heavier than air, the invisible cloud rolled down the valleys and filled the villages. People died in their beds. Cattle dropped where they stood. And the lake is still filling up today. Could it happen again?",
+    "captions": [
+      "A lake killed 1,746 people.",
+      "Gas from magma.",
+      "It burst out at once.",
+      "An invisible cloud.",
+      "It's refilling."
+    ],
+    "image_prompts": [
+      "extreme close-up of rust-red lake water bubbling, harsh light",
+      "tight shot of mist rolling low over dark water, high contrast",
+      "close-up of an empty bed in a dark hut, cold light",
+      "macro of dead cattle eye in grass, stark light",
+      "tight shot of a pipe spraying gas from a lake, dramatic light"
+    ]
+  },
+  {
+    "id": "moradabad-hailstorm-1888",
+    "photo_query": "hailstones",
+    "title": "The hailstorm that killed over 200 people",
+    "description": "On 30 April 1888, a hailstorm near Moradabad in India killed about 246 people with hailstones reported as large as oranges. #nature #facts #didyouknow",
+    "tags": [
+      "hail",
+      "weather",
+      "storms",
+      "india",
+      "disasters",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "In 1888, a storm in India killed about 246 people with ice. On the last day of April, hail fell around Moradabad that reports described as big as oranges. People caught in open fields had nowhere to hide. Some were battered to death. Others were buried under drifts of ice and froze. More than a thousand animals died too. It's still the deadliest hailstorm on record. Ever been caught in hail?",
+    "captions": [
+      "Killed by ice.",
+      "Hail like oranges.",
+      "Nowhere to hide.",
+      "Buried in drifts.",
+      "Deadliest on record."
+    ],
+    "image_prompts": [
+      "extreme close-up of a giant hailstone in a hand, harsh light",
+      "macro of layered ice inside a cracked hailstone, high contrast",
+      "tight shot of hail smashing into mud, cold light",
+      "close-up of ice piled against a wall, stark light",
+      "tight shot of a dark storm cloud core, dramatic light"
+    ]
+  },
+  {
+    "id": "kanto-fire-whirl-1923",
+    "photo_query": "fire tornado",
+    "title": "The fire tornado that killed 38,000 people in minutes",
+    "description": "After the 1923 Great Kanto earthquake, a fire whirl swept an open lot in Tokyo where crowds had sheltered, killing about 38,000. #nature #facts #didyouknow",
+    "tags": [
+      "fire tornado",
+      "fire whirl",
+      "earthquake",
+      "tokyo",
+      "disasters",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "A tornado made of fire killed about 38,000 people in Tokyo in minutes. In 1923 a huge earthquake set the city ablaze. Crowds fled to an open lot, thinking it was the safest place. They carried bedding and furniture with them. Then a whirl of flame, hundreds of metres tall, swept across the lot. Everything caught at once. Almost nobody there survived. Where would you have run?",
+    "captions": [
+      "A fire tornado.",
+      "After an earthquake.",
+      "Crowds fled to open ground.",
+      "The fire came for them.",
+      "Where would you run?"
+    ],
+    "image_prompts": [
+      "extreme close-up of a spinning column of flame, harsh light",
+      "tight shot of burning embers swirling in darkness, high contrast",
+      "close-up of cracked ground and broken tiles, cold light",
+      "macro of a burning cloth bundle, stark light",
+      "tight shot of a fire whirl over rubble, dramatic glow"
+    ]
+  },
+  {
+    "id": "falling-frozen-iguanas",
+    "photo_query": "Iguana iguana",
+    "title": "In Florida, iguanas fall out of trees when it gets cold",
+    "description": "Green iguanas in Florida go rigid below about 10 degrees Celsius and drop from trees; many recover, but cold snaps kill thousands. #nature #facts #didyouknow",
+    "tags": [
+      "iguanas",
+      "florida",
+      "reptiles",
+      "cold snap",
+      "weather",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "In Florida, when it gets cold, iguanas fall out of the sky. Green iguanas are cold-blooded, and below about ten degrees Celsius their bodies shut down. They lose their grip and drop from trees onto pavements, stiff as boards. They look dead. Most are not. As the sun warms them, they twitch, blink and walk off. But in hard freezes, thousands never wake up. Would you pick one up?",
+    "captions": [
+      "Iguanas fall from trees.",
+      "Too cold to move.",
+      "Stiff as boards.",
+      "Then they wake up.",
+      "Some never do."
+    ],
+    "image_prompts": [
+      "extreme close-up of a stiff iguana lying on concrete, harsh light",
+      "tight shot of an iguana's frosted eye, cold light",
+      "close-up of iguana claws loosening on a branch, high contrast",
+      "macro of scaly green skin with frost, stark light",
+      "tight shot of an iguana's head lifting in morning sun"
+    ]
+  },
+  {
+    "id": "trap-jaw-ant",
+    "photo_query": "Odontomachus",
+    "title": "This ant's jaws snap shut at over 200 km/h",
+    "description": "Trap-jaw ants close their mandibles in a fraction of a millisecond and can fire themselves into the air with them. #nature #facts #didyouknow",
+    "tags": [
+      "trap-jaw ant",
+      "ants",
+      "insects",
+      "fastest animals",
+      "jaws",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "This ant's jaws snap shut at over 200 kilometres an hour. The trap-jaw ant holds its mandibles open wide, locked like a spring. Tiny hairs act as triggers. When prey brushes them, the jaws slam closed in a fraction of a millisecond, one of the fastest movements in nature. When danger comes, it snaps them against the ground and fires itself into the air. What else uses its mouth as a launcher?",
+    "captions": [
+      "Over 200 km/h.",
+      "Jaws locked open.",
+      "Hair triggers.",
+      "Faster than a blink.",
+      "It launches itself."
+    ],
+    "image_prompts": [
+      "extreme close-up of an ant with long jaws held wide open, harsh light",
+      "macro of trigger hairs between ant mandibles, high contrast",
+      "tight shot of ant jaws clamped on a termite, cold light",
+      "close-up of an ant mid-air above soil, stark light",
+      "tight shot of an ant face staring at camera, dramatic light"
+    ]
+  },
+  {
+    "id": "rattlesnake-severed-head",
+    "photo_query": "Crotalus",
+    "title": "A rattlesnake can still bite after its head is cut off",
+    "description": "A severed rattlesnake head can bite and inject venom by reflex for up to an hour, as a Texas man learned in 2018. #nature #facts #didyouknow",
+    "tags": [
+      "rattlesnake",
+      "snakes",
+      "venom",
+      "snakebite",
+      "reflexes",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "A rattlesnake can bite you after its head has been cut off. Its nerves keep firing for up to an hour, and the jaw strikes by reflex at anything warm. In 2018, a Texas man beheaded one with a shovel. When he bent down to pick up the head, it bit him and pumped in its full load of venom. He needed 26 doses of antivenom to survive. Would you have touched it?",
+    "captions": [
+      "Cut off its head.",
+      "It still bites.",
+      "Nerves keep firing.",
+      "Full dose of venom.",
+      "26 vials of antivenom."
+    ],
+    "image_prompts": [
+      "extreme close-up of a rattlesnake's open jaws and fangs, harsh light",
+      "tight shot of a rattlesnake head lying on dirt, high contrast",
+      "macro of venom dripping from a fang, cold light",
+      "close-up of a shovel blade in desert sand, stark light",
+      "tight shot of a rattle tail shaking, dramatic light"
+    ]
+  },
+  {
+    "id": "alligator-gar-toxic-roe",
+    "photo_query": "Atractosteus spatula",
+    "title": "This giant fish lays eggs that are poisonous to eat",
+    "description": "The alligator gar, a fish that has barely changed in millions of years, produces eggs that are toxic to humans. #nature #facts #didyouknow",
+    "tags": [
+      "alligator gar",
+      "fish",
+      "living fossils",
+      "toxic",
+      "rivers",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "This fish's eggs are poisonous, and that has helped it survive for millions of years. The alligator gar grows close to three metres long, with a snout full of needle teeth and armour-like scales. Its bright green eggs carry a toxin that makes people and many animals violently sick. So predators learn to leave its nests alone. Gars like it were swimming alongside dinosaurs. Would you swim with one?",
+    "captions": [
+      "Its eggs are poison.",
+      "Three metres long.",
+      "Needle teeth.",
+      "Predators leave them alone.",
+      "Swam with dinosaurs."
+    ],
+    "image_prompts": [
+      "extreme close-up of an alligator gar's toothy snout, harsh light",
+      "macro of bright green fish eggs on a rock, high contrast",
+      "tight shot of diamond armour scales on a fish, cold light",
+      "close-up of a gar eye in murky water, stark light",
+      "tight shot of a huge gar head breaking the surface"
+    ]
+  },
+  {
+    "id": "hornbill-sealed-nest",
+    "photo_query": "Bucerotidae",
+    "title": "This bird walls herself inside a tree for months",
+    "description": "Female hornbills seal themselves into tree cavities with mud and droppings and rely completely on the male to feed them. #nature #facts #didyouknow",
+    "tags": [
+      "hornbill",
+      "birds",
+      "nesting",
+      "africa",
+      "asia",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "This bird seals herself inside a tree and stays there for months. A female hornbill plasters the nest hole shut with mud, food and her own droppings, leaving one narrow slit. Then she sheds her flight feathers. She can no longer fly. Her mate passes every meal through that slit. If he is killed, she and her chicks can starve inside the wall. Would you trust anyone that much?",
+    "captions": [
+      "She walls herself in.",
+      "Mud and droppings.",
+      "She sheds her feathers.",
+      "He feeds her through a slit.",
+      "If he dies..."
+    ],
+    "image_prompts": [
+      "extreme close-up of a hornbill beak poking through a slit in a tree, harsh light",
+      "macro of dried mud sealing a tree hole, high contrast",
+      "tight shot of a hornbill's eye inside darkness, cold light",
+      "close-up of a male hornbill holding fruit in its beak, stark light",
+      "tight shot of a sealed tree cavity in shadow"
+    ]
+  },
+  {
+    "id": "polar-bear-cannibalism",
+    "photo_query": "Ursus maritimus",
+    "title": "Starving polar bears are eating each other",
+    "description": "Adult male polar bears kill and eat cubs and other bears, and scientists have reported more cases as sea ice shrinks. #nature #facts #didyouknow",
+    "tags": [
+      "polar bear",
+      "cannibalism",
+      "arctic",
+      "sea ice",
+      "predators",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "Polar bears are eating each other. Large males hunt down cubs, and sometimes other adults, and eat them. It's always happened, but researchers have reported more cases as the sea ice melts. Less ice means fewer seals within reach, and a starving male sees a cub as food. Mothers fight back, sometimes losing their own lives. And the cubs can't outrun him. How hungry would you have to be?",
+    "captions": [
+      "They eat each other.",
+      "Males hunt cubs.",
+      "Less ice, fewer seals.",
+      "Mothers fight back.",
+      "How hungry?"
+    ],
+    "image_prompts": [
+      "extreme close-up of a polar bear's bloodied muzzle, harsh light",
+      "tight shot of a polar bear cub's frightened face, cold light",
+      "close-up of a male polar bear stalking on ice, high contrast",
+      "macro of huge claws on cracked ice, stark light",
+      "tight shot of a mother bear roaring, dramatic light"
+    ]
+  },
+  {
+    "id": "brown-bear-eats-alive",
+    "photo_query": "Ursus arctos",
+    "title": "Bears usually don't kill their food before eating it",
+    "description": "Brown bears often start eating large prey such as moose and elk calves before it is dead, because they lack a quick killing bite. #nature #facts #didyouknow",
+    "tags": [
+      "brown bear",
+      "grizzly",
+      "predators",
+      "moose",
+      "wildlife",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "Bears often don't bother to kill their food first. A wolf or a big cat has a quick killing bite. A brown bear just pins its prey down and starts eating. Moose and elk calves are often still alive while it feeds. In spring, bears are some of the biggest killers of newborn calves. They track them by smell through the grass. Would you want to meet one in May?",
+    "captions": [
+      "They don't kill first.",
+      "No killing bite.",
+      "They just start eating.",
+      "Newborn calves.",
+      "Meet one in May?"
+    ],
+    "image_prompts": [
+      "extreme close-up of a grizzly bear's open jaws, harsh light",
+      "tight shot of bear claws pressing into grass, high contrast",
+      "close-up of a moose calf's eye in fear, cold light",
+      "macro of a bear's nose sniffing, stark light",
+      "tight shot of a grizzly face with blood on fur, dramatic light"
+    ]
+  },
+  {
+    "id": "lemming-suicide-myth",
+    "photo_query": "Lemmus",
+    "title": "Lemmings don't jump off cliffs. A film crew threw them",
+    "description": "Lemmings do not commit mass suicide; the famous footage in a 1958 Disney documentary was staged by the filmmakers. #nature #facts #didyouknow",
+    "tags": [
+      "lemmings",
+      "myths",
+      "documentary",
+      "rodents",
+      "arctic",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "Lemmings don't jump off cliffs. A film crew pushed them. In the 1958 Disney film White Wilderness, viewers saw lemmings leap to their deaths in a mass suicide. It was staged. The animals were shipped in and driven off a ledge into a river. Real lemmings boom and crash in numbers, and some drown while migrating. But they don't kill themselves. So why does everyone still believe it?",
+    "captions": [
+      "They don't jump.",
+      "A film crew pushed them.",
+      "1958.",
+      "It was staged.",
+      "Why do we believe it?"
+    ],
+    "image_prompts": [
+      "extreme close-up of a lemming's face and whiskers, harsh light",
+      "tight shot of a lemming on a rocky ledge, high contrast",
+      "close-up of an old film camera lens, cold light",
+      "macro of a lemming paw on wet rock, stark light",
+      "tight shot of a lemming in churning river water"
+    ]
+  },
+  {
+    "id": "ladybird-cannibal-larvae",
+    "photo_query": "Coccinellidae",
+    "title": "Ladybird babies eat their own brothers and sisters",
+    "description": "Ladybird larvae often eat unhatched eggs and siblings, and mothers lay extra eggs to feed them. #nature #facts #didyouknow",
+    "tags": [
+      "ladybird",
+      "ladybug",
+      "insects",
+      "cannibalism",
+      "larvae",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "Ladybird babies eat their brothers and sisters. The first larvae to hatch turn straight to the unhatched eggs beside them, and chew them open. Mothers even lay extra eggs that will never hatch, just as a first meal. Later, hungry larvae eat each other. Adults bleed a foul yellow poison from their knees when grabbed. And invasive harlequin ladybirds eat the native ones. Still think they're cute?",
+    "captions": [
+      "They eat siblings.",
+      "The first meal: eggs.",
+      "Mum lays spares.",
+      "They bleed poison.",
+      "Still cute?"
+    ],
+    "image_prompts": [
+      "extreme close-up of a spiky ladybird larva eating an egg, harsh light",
+      "macro of yellow ladybird eggs on a leaf, high contrast",
+      "tight shot of a ladybird with a yellow drop at its leg joint, cold light",
+      "close-up of two larvae fighting on a stem, stark light",
+      "tight shot of a red ladybird face, dramatic light"
+    ]
+  },
+  {
+    "id": "photuris-femme-fatale-firefly",
+    "photo_query": "Photuris",
+    "title": "This firefly fakes a love signal to eat other fireflies",
+    "description": "Female Photuris fireflies mimic the flash replies of other species, lure in the males, and eat them. #nature #facts #didyouknow",
+    "tags": [
+      "fireflies",
+      "insects",
+      "mimicry",
+      "predators",
+      "bioluminescence",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "Some fireflies flash a fake love signal, then eat whoever answers. Each firefly species has its own flashing code for finding a mate. Female Photuris fireflies learn the reply code of other species. A male flashes, she flashes back, and he flies down to meet her. She grabs him and eats him. She even steals his defensive chemicals for herself. Ever wonder what those summer lights are really saying?",
+    "captions": [
+      "A fake love signal.",
+      "She copies the code.",
+      "He flies to her.",
+      "She eats him.",
+      "What are they saying?"
+    ],
+    "image_prompts": [
+      "extreme close-up of a firefly's glowing abdomen in darkness, harsh light",
+      "macro of a firefly's head and big eyes, high contrast",
+      "tight shot of one firefly gripping another, cold light",
+      "close-up of firefly lights in black grass, stark glow",
+      "tight shot of a firefly wing case and legs, dramatic light"
+    ]
+  },
+  {
+    "id": "rat-bite-fever",
+    "photo_query": "Rattus norvegicus",
+    "title": "A pet rat's scratch can give you a deadly fever",
+    "description": "Rat-bite fever, caught from rat bites, scratches or contaminated food, kills about one in ten people if untreated. #nature #facts #didyouknow",
+    "tags": [
+      "rat-bite fever",
+      "rats",
+      "bacteria",
+      "pets",
+      "disease",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "A scratch from a pet rat can give you a fever that kills one in ten people untreated. It's called rat-bite fever, and most rats carry the bacteria without looking sick. You don't even need a bite. In 1926, hundreds of people in Haverhill, Massachusetts, caught it from milk contaminated by rats. It brings fever, rash and swollen joints, and it can attack the heart. Wash your hands after cuddling?",
+    "captions": [
+      "A rat scratch.",
+      "One in ten untreated.",
+      "Rats look healthy.",
+      "Milk spread it.",
+      "Wash your hands?"
+    ],
+    "image_prompts": [
+      "extreme close-up of a rat's teeth and whiskers, harsh light",
+      "macro of a thin red scratch on a finger, high contrast",
+      "tight shot of a pet rat in cupped hands, cold light",
+      "close-up of an old glass milk bottle, stark light",
+      "tight shot of a rat's dark eye, dramatic shadow"
+    ]
+  },
+  {
+    "id": "octopus-mating-cannibalism",
+    "photo_query": "Octopus cyanea",
+    "title": "Mating with this octopus can get the male strangled and eaten",
+    "description": "Female octopuses of some species strangle and eat males after mating, which is why males mate from arm's length. #nature #facts #didyouknow",
+    "tags": [
+      "octopus",
+      "mating",
+      "cannibalism",
+      "ocean",
+      "cephalopods",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "For a male octopus, mating can end with him strangled and eaten. In some species, the female is bigger and hungrier. So males keep their distance, reaching out with one special arm to pass over sperm. Divers have filmed females wrapping their arms around a male, smothering him, and dragging him back to the den to eat. And even if he escapes, he will die within weeks. Worth it?",
+    "captions": [
+      "Mating can kill him.",
+      "She's bigger.",
+      "He mates at arm's length.",
+      "She strangles him.",
+      "Worth it?"
+    ],
+    "image_prompts": [
+      "extreme close-up of an octopus eye and skin texture, harsh light",
+      "tight shot of tentacles wrapping around another octopus, high contrast",
+      "macro of octopus suckers gripping, cold light",
+      "close-up of an octopus den in coral rubble, stark light",
+      "tight shot of an octopus arm reaching out slowly"
+    ]
+  },
+  {
+    "id": "terror-bird",
+    "photo_query": "Phorusrhacidae",
+    "title": "This bird was three metres tall and killed with an axe-like beak",
+    "description": "Terror birds were giant flightless predators in the Americas, some nearly three metres tall, with hooked beaks used like hatchets. #nature #facts #didyouknow",
+    "tags": [
+      "terror bird",
+      "prehistoric",
+      "fossils",
+      "birds",
+      "predators",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "After the dinosaurs died, giant birds took over as top predators. Terror birds stood up to three metres tall and couldn't fly. They didn't need to. They ran down prey and struck with a huge hooked beak, swinging their heads like a hatchet. One species had a skull longer than a horse's head. They hunted the Americas for millions of years. Could you outrun one?",
+    "captions": [
+      "After the dinosaurs.",
+      "Three metres tall.",
+      "A beak like a hatchet.",
+      "A skull bigger than a horse's.",
+      "Could you outrun it?"
+    ],
+    "image_prompts": [
+      "extreme close-up of a giant hooked bird beak, harsh light",
+      "tight shot of a massive bird skull fossil, high contrast",
+      "close-up of a fierce bird eye with feathers, cold light",
+      "macro of a huge clawed bird foot in mud, stark light",
+      "tight shot of a beak striking downward, dramatic light"
+    ]
+  },
+  {
+    "id": "deinosuchus-dinosaur-eater",
+    "photo_query": "Deinosuchus",
+    "title": "This crocodile was big enough to eat dinosaurs",
+    "description": "Deinosuchus was a giant crocodylian up to about ten metres long, and its tooth marks have been found on dinosaur bones. #nature #facts #didyouknow",
+    "tags": [
+      "deinosuchus",
+      "crocodile",
+      "prehistoric",
+      "dinosaurs",
+      "fossils",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "There was a crocodile that ate dinosaurs. Deinosuchus grew to around ten metres long, with teeth as thick as bananas. It lurked in rivers and coastal swamps, waiting for something to come and drink. Scientists have found its bite marks on dinosaur bones, including a tyrannosaur. It probably grabbed them and dragged them under, like crocodiles do today. Where was the safest place to drink?",
+    "captions": [
+      "A dinosaur-eating croc.",
+      "Ten metres long.",
+      "Banana-sized teeth.",
+      "Bite marks on bones.",
+      "Dragged under."
+    ],
+    "image_prompts": [
+      "extreme close-up of huge crocodile teeth in a jaw, harsh light",
+      "tight shot of a giant croc eye at the water surface, high contrast",
+      "macro of bite marks on a fossil bone, cold light",
+      "close-up of a massive scaly snout in swamp water, stark light",
+      "tight shot of jaws bursting from murky water"
+    ]
+  },
+  {
+    "id": "helicoprion-spiral-jaw",
+    "photo_query": "Helicoprion",
+    "title": "This shark-like fish had a buzzsaw of teeth in its mouth",
+    "description": "Helicoprion had a spiral whorl of teeth in its lower jaw, and it took scientists about a century to work out where it went. #nature #facts #didyouknow",
+    "tags": [
+      "helicoprion",
+      "prehistoric",
+      "fossils",
+      "sharks",
+      "teeth",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "This fish had a buzzsaw for a mouth. Helicoprion lived around 290 million years ago, and its teeth grew in a spiral. New teeth formed in the middle and old ones rolled outward but never fell out. For about a hundred years, scientists couldn't work out where the spiral even went. Scans finally showed it sat in the lower jaw, slicing prey as it closed. What did it eat?",
+    "captions": [
+      "A buzzsaw mouth.",
+      "Teeth in a spiral.",
+      "They never fell out.",
+      "A century-old mystery.",
+      "In the lower jaw."
+    ],
+    "image_prompts": [
+      "extreme close-up of a spiral fossil tooth whorl, harsh light",
+      "macro of serrated fossil teeth in stone, high contrast",
+      "tight shot of a fish jaw closing in dark water, cold light",
+      "close-up of a fossil spiral under a lamp, stark light",
+      "tight shot of a shadowy fish head in deep blue"
+    ]
+  },
+  {
+    "id": "executioner-wasp",
+    "photo_query": "Polistes carnifex",
+    "title": "This wasp's sting was described as torture",
+    "description": "Polistes carnifex, the executioner wasp, has one of the most painful stings ever ranked on the Schmidt sting pain index. #nature #facts #didyouknow",
+    "tags": [
+      "executioner wasp",
+      "wasps",
+      "stings",
+      "insects",
+      "pain",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "Its name means executioner, and scientists say its sting feels like torture. Polistes carnifex is a large paper wasp from Central and South America. The entomologist who ranked insect stings gave it his highest pain score. He said it hurts so much that all you can do is lie down and scream. It's bright yellow and builds open nests on houses. Would you knock one down?",
+    "captions": [
+      "The executioner.",
+      "Highest pain score.",
+      "Lie down and scream.",
+      "Nests on houses.",
+      "Would you knock it down?"
+    ],
+    "image_prompts": [
+      "extreme close-up of a yellow wasp's face and mandibles, harsh light",
+      "macro of a wasp stinger with a venom droplet, high contrast",
+      "tight shot of a paper wasp nest with wasps, cold light",
+      "close-up of a wasp on a door frame, stark light",
+      "tight shot of a wasp's wings and stripes, dramatic light"
+    ]
+  },
+  {
+    "id": "chimpanzee-colobus-hunt",
+    "photo_query": "Piliocolobus",
+    "title": "Chimpanzees hunt monkeys in teams and eat them alive",
+    "description": "Chimpanzees hunt red colobus monkeys cooperatively and often begin eating before the prey has died. #nature #facts #didyouknow",
+    "tags": [
+      "chimpanzee",
+      "colobus",
+      "monkeys",
+      "primates",
+      "hunting",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "Chimpanzees hunt monkeys in teams, and often eat them alive. In the forests of Africa, groups of chimps chase red colobus monkeys through the canopy. Some block escape routes while others climb in for the grab. When one is caught, the hunters tear it apart and share the meat, often before it has died. In some places, chimps kill a big share of the local colobus every year. Still think they're gentle?",
+    "captions": [
+      "They hunt in teams.",
+      "Red colobus monkeys.",
+      "They block escape routes.",
+      "Eaten alive.",
+      "Still gentle?"
+    ],
+    "image_prompts": [
+      "extreme close-up of a chimpanzee baring its teeth, harsh light",
+      "tight shot of a colobus monkey's frightened face, high contrast",
+      "close-up of chimp hands gripping a branch, cold light",
+      "macro of a chimp eye in the canopy, stark light",
+      "tight shot of chimps screaming in green shadows"
+    ]
+  },
+  {
+    "id": "kangaroo-drowns-dogs",
+    "photo_query": "Macropus giganteus",
+    "title": "Kangaroos can lure dogs into water and drown them",
+    "description": "When chased, eastern grey kangaroos sometimes retreat into water and hold attacking dogs under with their forearms. #nature #facts #didyouknow",
+    "tags": [
+      "kangaroo",
+      "australia",
+      "dogs",
+      "marsupials",
+      "wildlife",
+      "nature",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "A kangaroo can drown a dog. When chased, a big kangaroo heads for the nearest dam or river and wades in up to its chest. The dog follows, swimming. The kangaroo then grabs it with its forearms and holds it underwater. Farmers in Australia have lost dogs this way, and some owners went in to save them and got hurt. Would you go in after your dog?",
+    "captions": [
+      "It can drown a dog.",
+      "Into the water.",
+      "The dog swims after.",
+      "Held under.",
+      "Would you go in?"
+    ],
+    "image_prompts": [
+      "extreme close-up of a kangaroo's face with wet fur, harsh light",
+      "tight shot of kangaroo forearms and claws, high contrast",
+      "close-up of a dog's head swimming in brown water, cold light",
+      "macro of claws gripping wet fur, stark light",
+      "tight shot of a kangaroo standing chest-deep in a dam"
+    ]
   }
 ]
