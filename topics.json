@@ -1,36 +1,5 @@
 [
   {
-    "id": "megalodon",
-    "photo_query": "megalodon tooth",
-    "title": "This shark ate whales with teeth as long as your hand #shorts",
-    "description": "Megalodon had teeth up to about 18 cm long and left bite marks on fossil whale bones before vanishing over 3 million years ago. #shorts #nature #facts #didyouknow",
-    "tags": [
-      "megalodon",
-      "sharks",
-      "prehistoric",
-      "whales",
-      "nature",
-      "facts",
-      "didyouknow",
-      "shorts"
-    ],
-    "script": "This shark's teeth were as long as your hand, and whales were its food. Megalodon's bite is estimated at more than ten tonnes of force, enough to crush a car. Fossil whale bones still carry the gouges. Some show bites to the flippers and tail, the parts a whale needs to escape. Its babies may have been two metres long at birth. Then, over three million years ago, it vanished.",
-    "captions": [
-      "Hand-sized teeth.",
-      "It ate whales.",
-      "Ten tonnes of bite.",
-      "Gouges in the bone.",
-      "Then it vanished."
-    ],
-    "image_prompts": [
-      "extreme close-up of a giant serrated shark tooth, harsh light",
-      "tight shot of huge open shark jaws, high contrast",
-      "macro of deep gouges in fossil whale bone, dramatic light",
-      "close-up of an enormous black shark eye, stark light",
-      "tight shot of a giant tooth held in a human hand, cold light"
-    ]
-  },
-  {
     "id": "jaekelopterus-sea-scorpion",
     "photo_query": "eurypterid",
     "title": "A sea scorpion bigger than you once ruled the rivers #shorts",
