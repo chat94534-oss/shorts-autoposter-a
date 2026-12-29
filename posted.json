@@ -3898,5 +3898,11 @@
     "photo_query": "vibrio cholerae",
     "title": "This disease can drain a litre from you every hour #shorts",
     "script": "This bacterium can drain a litre of water out of you every hour. Cholera slips in through dirty water and latches onto your gut. Its toxin jams your cells wide open, and your body's fluid pours out. Your eyes sink. Your skin wrinkles. Your blood thickens until your heart struggles to move it. A healthy adult can die within hours. The treatment is astonishingly simple. Clean water, sugar and salt, replaced fast enough."
+  },
+  {
+    "id": "gas-gangrene",
+    "photo_query": "clostridium perfringens",
+    "title": "This infection makes your flesh crackle with gas #shorts",
+    "script": "This infection makes your flesh crackle like bubble wrap. Gas gangrene starts when soil bacteria get deep inside a wound. With no oxygen, they thrive, and they can double in about ten minutes. Their toxins kill the muscle around them, then they feed on the dead tissue and release gas. The skin bloats and turns bronze, then black. It can spread by centimetres an hour. Often, surgeons can only cut faster than it grows."
   }
 ]

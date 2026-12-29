@@ -1,36 +1,5 @@
 [
   {
-    "id": "gas-gangrene",
-    "photo_query": "clostridium perfringens",
-    "title": "This infection makes your flesh crackle with gas #shorts",
-    "description": "Gas gangrene, usually caused by Clostridium perfringens, destroys muscle quickly and fills tissue with gas. #shorts #nature #facts #didyouknow",
-    "tags": [
-      "gas gangrene",
-      "bacteria",
-      "infection",
-      "microbes",
-      "nature",
-      "facts",
-      "didyouknow",
-      "shorts"
-    ],
-    "script": "This infection makes your flesh crackle like bubble wrap. Gas gangrene starts when soil bacteria get deep inside a wound. With no oxygen, they thrive, and they can double in about ten minutes. Their toxins kill the muscle around them, then they feed on the dead tissue and release gas. The skin bloats and turns bronze, then black. It can spread by centimetres an hour. Often, surgeons can only cut faster than it grows.",
-    "captions": [
-      "Flesh that crackles.",
-      "It starts in soil.",
-      "Doubling in minutes.",
-      "It feeds on dead muscle.",
-      "Surgeons must cut."
-    ],
-    "image_prompts": [
-      "extreme macro of rod-shaped bacteria multiplying, harsh light",
-      "close-up of dirt around a bandaged wound, high contrast",
-      "macro of gas bubbles trapped under a membrane, dramatic light",
-      "tight shot of a surgeon's scalpel gleaming, stark light",
-      "extreme close-up of dark bronze mottled skin, cold light"
-    ]
-  },
-  {
     "id": "kuru-laughing-death",
     "photo_query": "kuru disease",
     "title": "Eating the dead gave these people a fatal brain disease #shorts",
