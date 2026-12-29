@@ -1,36 +1,5 @@
 [
   {
-    "id": "cholera-bacteria",
-    "photo_query": "vibrio cholerae",
-    "title": "This disease can drain a litre from you every hour #shorts",
-    "description": "Severe cholera can cause fluid losses of up to a litre an hour and can kill within hours without treatment. #shorts #nature #facts #didyouknow",
-    "tags": [
-      "cholera",
-      "bacteria",
-      "disease",
-      "microbes",
-      "nature",
-      "facts",
-      "didyouknow",
-      "shorts"
-    ],
-    "script": "This bacterium can drain a litre of water out of you every hour. Cholera slips in through dirty water and latches onto your gut. Its toxin jams your cells wide open, and your body's fluid pours out. Your eyes sink. Your skin wrinkles. Your blood thickens until your heart struggles to move it. A healthy adult can die within hours. The treatment is astonishingly simple. Clean water, sugar and salt, replaced fast enough.",
-    "captions": [
-      "A litre an hour.",
-      "It jams your cells open.",
-      "Your blood thickens.",
-      "Dead within hours.",
-      "The cure is simple."
-    ],
-    "image_prompts": [
-      "extreme macro of curved bacteria with long tails, harsh light",
-      "close-up of murky water in a glass, high contrast",
-      "macro of bacteria clinging to gut tissue, dramatic light",
-      "tight shot of wrinkled dehydrated fingertips, stark light",
-      "close-up of a saline drip drop falling, cold light"
-    ]
-  },
-  {
     "id": "gas-gangrene",
     "photo_query": "clostridium perfringens",
     "title": "This infection makes your flesh crackle with gas #shorts",
