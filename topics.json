@@ -1,36 +1,5 @@
 [
   {
-    "id": "mucormycosis-black-fungus",
-    "photo_query": "rhizopus",
-    "title": "This bread mould can eat into your face #shorts",
-    "description": "Mucormycosis is a rare, fast infection by common moulds. India recorded more than 40,000 cases in 2021. #shorts #nature #facts #didyouknow",
-    "tags": [
-      "black fungus",
-      "mucormycosis",
-      "mould",
-      "fungi",
-      "nature",
-      "facts",
-      "didyouknow",
-      "shorts"
-    ],
-    "script": "Mould like the fuzz on old bread can eat through a human face. It is called mucormycosis, or black fungus. Most people breathe in the spores and never notice. But if your immune system is weak, they can sprout in your sinuses. The threads grow into blood vessels and choke them, so the tissue turns black and dies. In 2021, India recorded over forty thousand cases. Surgeons removed eyes to save lives.",
-    "captions": [
-      "The fuzz on old bread.",
-      "It sprouts in sinuses.",
-      "Tissue turns black.",
-      "Forty thousand cases.",
-      "Surgeons removed eyes."
-    ],
-    "image_prompts": [
-      "extreme macro of black mould spores on stalks, harsh light",
-      "close-up of fuzzy mould on bread, high contrast",
-      "macro of fungal threads piercing a red vessel, dramatic light",
-      "tight shot of spores drifting in a light beam, stark light",
-      "extreme close-up of grey fungal filaments, cold light"
-    ]
-  },
-  {
     "id": "sporothrix-cat-fungus",
     "photo_query": "sporothrix",
     "title": "A cat scratch is spreading this ulcer-causing fungus #shorts",
