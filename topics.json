@@ -1,36 +1,5 @@
 [
   {
-    "id": "sporothrix-cat-fungus",
-    "photo_query": "sporothrix",
-    "title": "A cat scratch is spreading this ulcer-causing fungus #shorts",
-    "description": "Sporothrix brasiliensis spreads from infected cats to people through scratches and bites, mainly in Brazil. #shorts #nature #facts #didyouknow",
-    "tags": [
-      "sporothrix",
-      "fungus",
-      "cats",
-      "infection",
-      "nature",
-      "facts",
-      "didyouknow",
-      "shorts"
-    ],
-    "script": "In Brazil, a cat's scratch can plant a fungus under your skin. It is called Sporothrix brasiliensis. Infected cats break out in open sores on the face and paws, packed with fungus. One scratch or bite delivers it. Then a lump rises, bursts into an ulcer, and more lumps climb your arm along the lymph vessels. Thousands of people have caught it. It is treatable, but the pills can take months.",
-    "captions": [
-      "It starts with a scratch.",
-      "Sores full of fungus.",
-      "A lump bursts.",
-      "More climb your arm.",
-      "Months of pills."
-    ],
-    "image_prompts": [
-      "extreme close-up of cat claws extended, harsh light",
-      "macro of fungal spores on thin stalks, high contrast",
-      "tight shot of a cat face with a crusted nose, dramatic light",
-      "close-up of a line of red lumps along a forearm, stark light",
-      "macro of round yeast cells glowing, cold light"
-    ]
-  },
-  {
     "id": "mycetoma-madura-foot",
     "photo_query": "acacia thorn",
     "title": "One thorn can make your foot rot for years #shorts",

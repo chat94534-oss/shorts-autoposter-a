@@ -652,7 +652,8 @@
     "cholera-bacteria",
     "gas-gangrene",
     "kuru-laughing-death",
-    "mucormycosis-black-fungus"
+    "mucormycosis-black-fungus",
+    "sporothrix-cat-fungus"
   ],
   "quizzes_done": [
     "quiz-creepy-crawlies",
@@ -844,6 +845,14 @@
     "inat-453154174",
     "inat-459576253",
     "inat-112889377",
-    "inat-400371289"
+    "inat-400371289",
+    "inat-310977761",
+    "inat-756867515",
+    "inat-184457449",
+    "inat-9495144",
+    "inat-188492474",
+    "inat-755440687",
+    "inat-585273714",
+    "inat-351742983"
   ]
 }
