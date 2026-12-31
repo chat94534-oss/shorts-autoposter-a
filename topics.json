@@ -1,36 +1,5 @@
 [
   {
-    "id": "armadillo-leprosy",
-    "photo_query": "nine-banded armadillo",
-    "title": "This animal can give you leprosy #shorts",
-    "description": "Nine-banded armadillos in the southern United States carry leprosy bacteria and have been linked to human cases. #shorts #nature #facts #didyouknow",
-    "tags": [
-      "armadillo",
-      "leprosy",
-      "bacteria",
-      "animals",
-      "nature",
-      "facts",
-      "didyouknow",
-      "shorts"
-    ],
-    "script": "This animal can give you leprosy. The nine-banded armadillo is one of the few wild animals known to carry it. Its cool body helps the bacteria thrive, and in some southern US populations, up to one in five has been infected. The bacteria invade its nerves and organs. In 2011, genetic tests matched the armadillo strain to human patients. The twist is worse. Humans almost certainly gave it to them first.",
-    "captions": [
-      "It carries leprosy.",
-      "A cool body helps.",
-      "Up to one in five.",
-      "The strains matched.",
-      "We gave it to them."
-    ],
-    "image_prompts": [
-      "extreme close-up of an armadillo face and snout, harsh light",
-      "macro of banded armor plates, high contrast",
-      "tight shot of armadillo claws digging in soil, dramatic light",
-      "macro of rod-shaped bacteria in clusters, stark light",
-      "close-up of an armadillo ear and eye at night, cold light"
-    ]
-  },
-  {
     "id": "autumn-crocus-colchicine",
     "photo_query": "colchicum autumnale",
     "title": "This pretty flower shuts down your organs one by one #shorts",
